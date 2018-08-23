@@ -1,9 +1,9 @@
 | ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Man_Beard.png)  | Name: Chris Delphi<br/><br/>Role: Tester for Metal Market Trading<br/><br/> "_I want to generate a data set of test cases to prove a system's validation capability_"|
-|--------|:--------|
-| **Using Product Functionality**  |  `WEB UI` `GENERATOR`  |
-| **JSON Profile Source** | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM`  |
-| **Output**  | Data `Matching` and `Violating` Profile |
-| **As Input For**  | System validation capability testing  |
+|----------------------------------|:----------------------------------------|
+| **Using Product Functionality**  | `WEB UI` `GENERATOR`                    |
+| **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
+| **Output**                       | Data `Matching` and `Violating` Profile |
+| **As Input For**                 | System validation capability testing    |
 
 <BR/>
 
