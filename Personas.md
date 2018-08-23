@@ -1,4 +1,4 @@
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Man_Beard.png)  | Name: Chris Delphi<br/><br/>Role: Tester for Metal Market Trading<br/><br/> "_I want to generate a data set of test cases to prove a system's validation capability_"|
+| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Man_Beard.png) | Name: Chris Delphi<br/><br/>Role: Tester for Metal Market Trading<br/><br/> "_I want to generate a data set of test cases to prove a system's validation capability_" |
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `WEB UI` `GENERATOR`                    |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
@@ -7,9 +7,18 @@
 
 <BR/>
 
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Big_Hair.png)  | Name: Isabella Triest<br/><br/>Role: Performance/Load Tester for Rarinson Graphic Cards<br/><br/> "_I want to Load test my system with an arbitrarily large input data set to test non-functional requirements_"|
-|---|:---|
-| **Using Product Functionality**  |  `WEB UI` `GENERATOR`  |
-| **JSON Profile Source** | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM`  |
-| **Output**  | Data `Matching` Profile |
-| **As Input For**  | System validation capability testing  |
+| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Big_Hair.png) | Name: Isabella Triest<br/><br/>Role: Performance/Load Tester for Rarinson Graphic Cards<br/><br/> "_I want to Load test my system with an arbitrarily large input data set to test non- &nbsp; <BR/> functional requirements_"|
+|----------------------------------|:----------------------------------------|
+| **Using Product Functionality**  | `WEB UI` `GENERATOR`                    |
+| **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
+| **Output**                       | Data `Matching` Profile                 |
+| **As Input For**                 | System performance/load testing         |
+
+<BR/>
+
+| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Red_Hair.png) | Name: Natalie Hellmans<br/><br/>Role: Sales Person for Dansun Dry Goods<br/><br/> "_I want sample data to document our API responses, allowing format to be <BR/> confirmed by existing users or potential users in the sales pipeline_"|
+|----------------------------------|:----------------------------------------|
+| **Using Product Functionality**  | `PROFILER` `WEB UI` `GENERATOR`         |
+| **JSON Profile Source**          | `PROFILER` `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
+| **Output**                       | Data `Matching` Profile                 |
+| **As Input For**                 | Public facing API, for documenting mock response data and sales pipeline samples &nbsp; &nbsp; <BR/> for  potential client users. |
