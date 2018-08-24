@@ -1,4 +1,6 @@
-Welcome to the data-engineering-generator wiki!
+# Welcome 
+
+... to the **Data Engineering Generator** wiki.
 
 These pages are primarily intended for those who wish to contribute to the project by submitting bug reports, suggesting new features, commenting on new ideas, or even by submitting pull requests.
 
