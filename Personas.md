@@ -48,4 +48,4 @@
 | **Using Product Functionality**  | `WEB UI` `GENERATOR` `VALIDATOR`        |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
 | **Output**                       | Data `MATCHING` Profile, all possible combinations with no <br/> data set size limitation set. |
-| **As Input For**                 | Deep Dive Critical System Testing where there is little to no &nbsp; &nbsp; <br/> appetite for risk. |
+| **As Input For**                 | Deep Dive Critical System Testing where there is little to no &nbsp; <br/> appetite for risk. |
