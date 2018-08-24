@@ -43,7 +43,7 @@
 
 <BR/>
 
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Man_Dodgy_Beard.PNG) | Name: Pavel Danse<br/><br/>Role: Tester at Callum End Private Bank<br/><br/> "_I want to generate a combinatorically exhaustive <br/> set of data, for testing an API's robustness for my risk &nbsp; <br/> intolerant bank_"|
+| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Man_Dodgy_Beard.PNG) | Name: Pavel Danse<br/><br/>Role: Tester at Callum End Private Bank<br/><br/> "_I want to generate a combinatorically exhaustive <br/> set of data, for testing an API's robustness for my risk &nbsp; &nbsp; <br/> intolerant bank_"|
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `WEB UI` `GENERATOR` `VALIDATOR`        |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
