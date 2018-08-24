@@ -5,6 +5,10 @@
 * [[Personas]]
 * [[Profile Schema]]
   * [[Version 3]]
+* [[User Interface(s)]]
+* [[Profiler Service]]
+* [[Generator Service]]
+* [[Validator Service]]
 
 **Project Management**
 * [[Roadmap]]
