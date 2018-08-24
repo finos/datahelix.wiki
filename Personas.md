@@ -7,7 +7,7 @@
 
 <BR/>
 
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Big_Hair.png) | Name: Isabella Triest<br/><br/>Role: Performance/Load Tester for Rarinson Graphic Cards<br/><br/> "_I want to Load test my system with an arbitrarily large input data set to test non-functional requirements_"|
+| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Big_Hair.png) | Name: Isabella Triest<br/><br/>Role: Performance/Load Tester for Rarinson Graphic Cards<br/><br/> "_I want to Load test my system with an arbitrarily large <br/> input data set to test non-functional requirements_"|
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `WEB UI` `GENERATOR`                    |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
