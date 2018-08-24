@@ -2,7 +2,7 @@
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `WEB UI` `GENERATOR`                    |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
-| **Output**                       | Data `Matching` and `Violating` Profile |
+| **Output**                       | Data `MATCHING` and `VIOLATING` Profile |
 | **As Input For**                 | System validation capability testing    |
 
 <BR/>
@@ -11,7 +11,7 @@
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `WEB UI` `GENERATOR`                    |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
-| **Output**                       | Data `Matching` Profile                 |
+| **Output**                       | Data `MATCHING` Profile                 |
 | **As Input For**                 | System performance/load testing         |
 
 <BR/>
@@ -20,5 +20,5 @@
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `PROFILER` `WEB UI` `GENERATOR`         |
 | **JSON Profile Source**          | `PROFILER` `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
-| **Output**                       | Data `Matching` Profile                 |
+| **Output**                       | Data `MATCHING` Profile                 |
 | **As Input For**                 | Public facing API, for documenting mock response data and sales pipeline samples &nbsp; &nbsp; <BR/> for  potential client users. |
