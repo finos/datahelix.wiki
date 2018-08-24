@@ -49,3 +49,12 @@
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
 | **Output**                       | Data `MATCHING` Profile, all possible combinations with no <br/> data set size limitation set. |
 | **As Input For**                 | Deep Dive Critical System Testing where there is little to no &nbsp; <br/> appetite for risk. |
+
+<BR/>
+
+| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Black_Hair.png) | Name: Sabine Crest<br/><br/>Role: Tester for Student Results Ltd<br/><br/> "_I want to measure my existing test data's coverage against <br/> the range of possible data_" |
+|----------------------------------|:----------------------------------------|
+| **Using Product Functionality**  | `PROFILER` `WEB UI` `VALIDATOR`        |
+| **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
+| **Output**                       | Data `MATCHING` Profile, only where there are test coverage gaps <br/> in existing source data. |
+| **As Input For**                 | System Testing where some test data and rules exist, but there is &nbsp; <br/> uncertainty as to whether all test cases are covered. |
