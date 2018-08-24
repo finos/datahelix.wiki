@@ -22,3 +22,12 @@
 | **JSON Profile Source**          | `PROFILER` `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
 | **Output**                       | Data `MATCHING` Profile                 |
 | **As Input For**                 | Public facing API, for documenting mock response data <BR/> and sales pipeline samples for potential client users. |
+
+<BR/>
+
+| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Glasses.png) | Name: Susan Gurr<br/><br/>Role: Developer at Atrium Financial Services<br/><br/> "_I want sample data I can return from a non-production &nbsp; &nbsp; <br/> version of an  API_"|
+|----------------------------------|:----------------------------------------|
+| **Using Product Functionality**  | `WEB UI` `GENERATOR`         |
+| **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
+| **Output**                       | Data `MATCHING` Profile                 |
+| **As Input For**                 | Variety of mock responses for API method calls. |
