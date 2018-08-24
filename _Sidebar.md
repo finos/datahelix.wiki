@@ -4,7 +4,6 @@
 * [[Vision]]
 * [[Design]]
 * [[Development Process]]
-* [[Issue Tracking]]
 * [[Release Process]]
 
 **Contributing**
@@ -13,5 +12,4 @@
 * [[Feedback Channels]]
 * [[Code Organization]]
 * [[Coding Guidelines]]
-* [[Smoke Test]]
 * [[Contributor License Agreement]]
