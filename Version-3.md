@@ -76,7 +76,7 @@ One of:
   - `"if"`: A `Constraint`.
   - `"then"`: A `Constraint `that must hold if the if constraint holds.
   - `"else"` _(optional)_: A `Constraint` that must hold if the if constraint does not hold.
-- An atomic constraint
+- An [atomic contraint](Version-3#atomic-constraint-types)
 
 While it's not prohibited, wrapping conditional constraints in any other kind of constraint (eg, a not) may cause unintuitive results.
 
