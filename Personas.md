@@ -21,4 +21,4 @@
 | **Using Product Functionality**  | `PROFILER` `WEB UI` `GENERATOR`         |
 | **JSON Profile Source**          | `PROFILER` `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
 | **Output**                       | Data `MATCHING` Profile                 |
-| **As Input For**                 | Public facing API, for documenting mock response data and sales pipeline samples &nbsp; &nbsp; <BR/> for  potential client users. |
+| **As Input For**                 | Public facing API, for documenting mock response data and <BR/> sales pipeline samples for potential client users. |
