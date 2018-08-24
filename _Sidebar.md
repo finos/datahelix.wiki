@@ -1,8 +1,11 @@
 # [[Home]]
 
-**Project Management**
+**Design**
 * [[Vision]]
-* [[Design]]
+* [[Personas]]
+
+**Project Management**
+
 * [[Development Process]]
 * [[Release Process]]
 
