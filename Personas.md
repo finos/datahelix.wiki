@@ -39,4 +39,4 @@
 | **Using Product Functionality**  | `WEB UI` `GENERATOR` `VALIDATOR`        |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
 | **Output**                       | Data `MATCHING` Profile `RULES` only. No interest in `TRENDS` |
-| **As Input For**                 | System testing using third party aggregated data in specific formats. |
+| **As Input For**                 | System testing using third party aggregated data in specific <br/> formats. |
