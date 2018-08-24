@@ -31,3 +31,12 @@
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
 | **Output**                       | Data `MATCHING` Profile                 |
 | **As Input For**                 | Variety of mock responses for API method calls. |
+
+<BR/>
+
+| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Man_Chinstrap_Beard.png) | Name: Trevor Isieke<br/><br/>Role: Analyst Developer for Premium Market Insights<br/><br/> "_I want to validate data against known third party specifications_"|
+|----------------------------------|:----------------------------------------|
+| **Using Product Functionality**  | `WEB UI` `GENERATOR` `VALIDATOR`        |
+| **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
+| **Output**                       | Data `MATCHING` Profile `RULES` only. No interest in `TRENDS` |
+| **As Input For**                 | System testing using third party aggregated data in specific formats. |
