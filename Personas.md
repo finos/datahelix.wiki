@@ -16,9 +16,9 @@
 
 <BR/>
 
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Red_Hair.png) | Name: Natalie Hellmans<br/><br/>Role: Sales Person for Dansun Dry Goods<br/><br/> "_I want sample data to document our API responses, allowing <BR/> format to be confirmed by existing users or potential users <BR/> in the sales pipeline_"|
+| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Red_Hair.png) | Name: Natalie Hellmans<br/><br/>Role: Sales Person for Dansun Dry Goods<br/><br/> "_I want sample data to document our API responses, <BR/> allowing format to be confirmed by existing users or <BR/> potential users in the sales pipeline_"|
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `PROFILER` `WEB UI` `GENERATOR`         |
 | **JSON Profile Source**          | `PROFILER` `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
 | **Output**                       | Data `MATCHING` Profile                 |
-| **As Input For**                 | Public facing API, for documenting mock response data and <BR/> sales pipeline samples for potential client users. |
+| **As Input For**                 | Public facing API, for documenting mock response data <BR/> and sales pipeline samples for potential client users. |
