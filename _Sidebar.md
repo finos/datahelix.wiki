@@ -3,6 +3,8 @@
 **Design**
 * [[Vision]]
 * [[Personas]]
+* [[Profile Schema]]
+  * [[Version 3]]
 
 **Project Management**
 * [[Roadmap]]
