@@ -56,5 +56,5 @@
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `PROFILER` `WEB UI` `VALIDATOR`        |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
-| **Output**                       | Data `MATCHING` Profile, only where there are test coverage gaps <br/> in existing source data. |
-| **As Input For**                 | System Testing where some test data and rules exist, but there is &nbsp; <br/> uncertainty as to whether all test cases are covered. |
+| **Output**                       | Data `MATCHING` Profile, only where there are test coverage <br/> gaps  in existing source data. |
+| **As Input For**                 | System Testing where some test data and rules exist, but there <br/> is uncertainty as to whether all test cases are covered. |
