@@ -23,5 +23,5 @@ In the case of generating test cases through the command line tool, we output:
 # Algorithm
 
 1. For each rule `R`:
-    1. Create a modified version of the decision tree where one rule's content is replaced.
+    1. Create a modified version of the decision tree where one rule's content is replaced with (TBD - as an easy first pass, just replace it with a `NOT`-ed equivalent)..
     2. Generate data, using a combination strategy that only attempts to be exhaustive with respect to fields affected by `R`.
