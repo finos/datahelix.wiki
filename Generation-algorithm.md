@@ -74,9 +74,9 @@ This object has all the information needed to produce the values `[3, 4, 5, 6]`.
 
 The reduction algorithm works by converting each constraint into a corresponding, sparsely-populated fieldspec, and then merging them together. During merging, three outcomes are possible:
 
-* The two fieldspecs specify distinct, compatible restrictions (eg, "X is not null" and "X is greater than 3"), and the merge is uneventful
-* The two fieldspecs specify overlapping but compatible restrictions (eg, "X is in [2, 3, 8]" and "X is in [0, 2, 3]"), and the more restrictive interpretation is chosen (eg, "X is in [2, 3]").
-* The two fieldspecs specify overlapping but incompatible restrictions (eg, "X is greater than 2" and "X is less than 2"), the merge fails and the interpretation of the decision tree is rejected
+* The two fieldspecs specify distinct, compatible restrictions (eg, *X is not null* and *X is greater than 3*), and the merge is uneventful
+* The two fieldspecs specify overlapping but compatible restrictions (eg, *X is in [2, 3, 8]* and *X is in [0, 2, 3]*), and the more restrictive interpretation is chosen (eg, *X is in [2, 3]*).
+* The two fieldspecs specify overlapping but incompatible restrictions (eg, *X is greater than 2* and *X is less than 2*), the merge fails and the interpretation of the decision tree is rejected
 
 # Databags
 
