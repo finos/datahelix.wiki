@@ -48,13 +48,41 @@ As a post-processing step, we apply **Constraint Node simplification**:
 
 * If a Decision Node `D` contains a Constraint Node `C` with no constraints and a single Decision Node `E`, `E`'s Constraint Nodes can be added to `D` and `C` removed. This collapses the result of converting constraints like `OR(X, OR(Y, Z))`
 
+# Constraint reduction
+
+An interpretation of a decision tree could contain several atomic constraints related to a single field. To make it easier to reason about these collectively, we **reduce** them into more detailed, holistic objects. These objects are referred to as **fieldspecs**, and can express any restrictions expressed by a constraint. For instance, the constraints:
+
+* `ISGREATERTHANOREQUAL(X, 3)`
+* `ISLESSTHANOREQUAL(X, 6)`
+* `¬ISNULL(X)`
+
+could collapse to
+
+```
+{
+  min: 3,
+  max: 6,
+  nullability: not_null
+}
+```
+
+*(note: this is a conceptual example and not a reflection of actual object structure)*
+
+This object has all the information needed to produce the values `[3, 4, 5, 6]`.
+
+The reduction algorithm works by converting each constraint into a corresponding, sparsely-populated fieldspec, and then merging them together. During merging, three outcomes are possible:
+
+* The two fieldspecs specify distinct, compatible restrictions (eg, "X is not null" and "X is greater than 3"), and the merge is uneventful
+* The two fieldspecs specify overlapping but compatible restrictions (eg, "X is in [2, 3, 8]" and "X is in [0, 2, 3]"), and the more restrictive interpretation is chosen (eg, "X is in [2, 3]").
+* The two fieldspecs specify overlapping but incompatible restrictions (eg, "X is greater than 2" and "X is less than 2"), the merge fails and the interpretation of the decision tree is rejected
+
 # Databags
 
 A **databag** is an immutable mapping from fields to outputs, where outputs are a pairing of a *value* and *formatting information* (eg, a date formatting string or a number of decimal places). Different output targets (eg, CSV, JSON, XLS, DB) can interpret that pairing in different ways.
 
 Databags can be merged, but merging two databags fails if they have any keys in common.
 
-Much of the generation algorithm revolves around streams of databags, and operations that can be applied over them, such as:
+Fieldspecs are able to produce streams of databags containing valid values for the field they describe. Additional operations can then be applied over these streams, such as:
 
 * A memoizing decorator that records values being output so they can be replayed inexpensively
 * A filtering decorator that prevents repeated values being output
