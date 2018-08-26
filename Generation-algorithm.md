@@ -47,3 +47,16 @@ We can convert a set of constraints to a Constraint Node as follows:
 As a post-processing step, we apply **Constraint Node simplification**:
 
 * If a Decision Node `D` contains a Constraint Node `C` with no constraints and a single Decision Node `E`, `E`'s Constraint Nodes can be added to `D` and `C` removed. This collapses the result of converting constraints like `OR(X, OR(Y, Z))`
+
+# Databags
+
+A **databag** is an immutable mapping from fields to outputs, where outputs are a pairing of a *value* and *formatting information* (eg, a date formatting string or a number of decimal places). Different output targets (eg, CSV, JSON, XLS, DB) can interpret that pairing in different ways.
+
+Databags can be merged, but merging two databags fails if they have any keys in common.
+
+Much of the generation algorithm revolves around streams of databags, and operations that can be applied over them, such as:
+
+* A memoizing decorator that records values being output so they can be replayed inexpensively
+* A filtering decorator that prevents repeated values being output
+* A merger that takes multiple streams and applies one of the available [combination strategies]
+* A concatenator that takes multiple streams and outputs all the members of each.
