@@ -12,4 +12,4 @@ Designed for the generator. Separates constraints from fields and gives more fle
 Designed for, and only supported by, web front end.
 
 ## Version 1 - Deprecated
-Designed for the initial profiler requirements. It will shortly not exist in any form.
+Designed for the initial profiler requirements, no longer required.
