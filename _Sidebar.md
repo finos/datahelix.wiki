@@ -6,11 +6,11 @@
 * [[Profile Schema]]
   * [[Version 3]]
 * [[User Interface(s)]]
-* [[Profiler Service]]
-* [[Generator Service]]
+* [[Profiler]]
+* [[Generator]]
     * [[Generation algorithm]]
     * [[Deliberate violation]]
-* [[Validator Service]]
+* [[Validator]]
 
 **Project Management**
 * [[Roadmap]]
