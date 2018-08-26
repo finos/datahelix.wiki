@@ -36,6 +36,6 @@ We aim to solve (at least) the following user needs:
 
 # The Product
 A suite of tools:
-- That can profile data it is pointed at, including constraints and rules, or take in a profile created via a web front end/manually, which defines a users needs.
-- That can generate data from this profile via web page, CLI or Rest API interface, configured for volume and output needs.
-- That can validate the data produced back against the profile used to create it
+- That can [[profile|Profiler]] data it is pointed at, including constraints and rules, or take in a profile created via a web front end/manually, which defines a users needs.
+- That can [[generate|Generator]] data from this profile via web page, CLI or Rest API interface, configured for volume and output needs.
+- That can [[validate|Validator]] the data produced back against the profile used to create it
