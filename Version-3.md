@@ -55,16 +55,17 @@
 ## Constituent objects
 
 ### Profile
-`"fields"`: a set of `Field` objects
-`"rules"`: A set of objects, each either a `Rule` object or a `Constraint` object. If a `Constraint` object is supplied, it is implicitly interpreted as a `Rule`, with a description automatically generated from the constraint itself.
+* `"fields"`: a set of `Field` objects
+* `"rules"`: A set of objects, each either a `Rule` object or a `Constraint` object. If a `Constraint` object is supplied, it is implicitly interpreted as a `Rule`, with a description automatically generated from the constraint itself.
 
 ### Field
-`"name"`: A textual name of the field - these will be used as column headers in our output. Should be unique, as constraints will reference fields by name.
+* `"name"`: A textual name of the field - these will be used as column headers in our output. Should be unique, as constraints will reference fields by name.
 
 ### Rule
 A named collection of constraints. Test case generation revolves around rules, in that the generator will output a separate dataset for each rule, wherein each row violates the rule in a different way.
-- `"rule"`: A textual description of the rule
-- `"constraints"`: A set of constraints composing this rule
+
+* `"rule"`: A textual description of the rule
+* `"constraints"`: A set of constraints composing this rule
 
 ## Constraint
 One of:
@@ -76,11 +77,11 @@ One of:
   - `"not"`: A `Constraint`. This constraint is satisfied if the wrapped constraint is not.
 - A conditional constraint:
   - `"if"`: A `Constraint`.
-  - `"then"`: A `Constraint `that must hold if the if constraint holds.
-  - `"else"` _(optional)_: A `Constraint` that must hold if the if constraint does not hold.
+  - `"then"`: A `Constraint` that must hold if the `if` constraint holds.
+  - `"else"` _(optional)_: A `Constraint` that must hold if the `if` constraint does not hold.
 - An [atomic contraint](Version-3#atomic-constraint-types)
 
-While it's not prohibited, wrapping conditional constraints in any other kind of constraint (eg, a not) may cause unintuitive results.
+While it's not prohibited, wrapping conditional constraints in any other kind of constraint (eg, a `not`) may cause unintuitive results.
 
 ## Atomic constraint types
 This list is not fixed. We expect to add constraint types frequently.
