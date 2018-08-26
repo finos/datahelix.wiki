@@ -88,5 +88,5 @@ Fieldspecs are able to produce streams of databags containing valid values for t
 
 * A memoizing decorator that records values being output so they can be replayed inexpensively
 * A filtering decorator that prevents repeated values being output
-* A merger that takes multiple streams and applies one of the available [combination strategies]
+* A merger that takes multiple streams and applies one of the available [[combination strategies]]
 * A concatenator that takes multiple streams and outputs all the members of each.
