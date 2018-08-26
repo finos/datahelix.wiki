@@ -84,7 +84,7 @@ The reduction algorithm works by converting each constraint into a corresponding
 
 # Databags
 
-A **databag** is an immutable mapping from fields to outputs, where outputs are a pairing of a *value* and *formatting information* (eg, a date formatting string or a number of decimal places). Different output targets (eg, CSV, JSON, XLS, DB) can interpret that pairing in different ways.
+A **databag** is an immutable mapping from fields to outputs, where outputs are a pairing of a *value* and *formatting information* (eg, a date formatting string or a number of decimal places).
 
 Databags can be merged, but merging two databags fails if they have any keys in common.
 
@@ -94,3 +94,11 @@ Fieldspecs are able to produce streams of databags containing valid values for t
 * A filtering decorator that prevents repeated values being output
 * A merger that takes multiple streams and applies one of the available [[combination strategies]]
 * A concatenator that takes multiple streams and outputs all the members of each.
+
+# Output
+
+Once fieldspecs have generated streams of single-field databags, and databag stream combiners have merged them together, we should have a stream of databags that each contains all the information needed for a single datum. At this point, a serialiser can take each databag in turn and create an output. For instance,
+
+## CSV
+
+Given a databag, iterate through the fields in the profile, in order, and lookup values from the databag. Create a row of output from those values.
