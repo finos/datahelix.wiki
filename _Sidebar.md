@@ -8,7 +8,7 @@
 * [[User Interface(s)]]
 * [[Profiler Service]]
 * [[Generator Service]]
-** [[Generation algorithm]]
+    * [[Generation algorithm]]
 * [[Validator Service]]
 
 **Project Management**
