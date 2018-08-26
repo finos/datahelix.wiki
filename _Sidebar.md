@@ -11,6 +11,7 @@
     * [[Generation algorithm]]
     * [[Deliberate violation]]
 * [[Validator]]
+* [[Dataset analyser]]
 
 **Project Management**
 * [[Roadmap]]
