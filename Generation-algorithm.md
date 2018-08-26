@@ -39,7 +39,11 @@ We can convert a set of constraints to a Constraint Node as follows:
 
 1. Normalise the set of constraints
 2. Take each constraint in sequence:
-    * If the constraint is atomic, add to the Constraint Node
+    * If the constraint is atomic, add it to the Constraint Node
     * If the constraint is an `OR`, add a Decision Node. Convert the operands of the OR into Constraint Nodes
     * If the constraint is an `IF(X, Y)`, add a Decision Node with two Constraint Nodes. One is converted from `AND(X, Y)`, the other from `¬X`
     * If the constraint is an `IFELSE(X, Y, Z)`, add a Decision Node with two Constraint Nodes. One is converted from `AND(X, Y)`, the other from `AND(¬X, Z)`
+
+As a post-processing step, we apply **Constraint Node simplification**:
+
+* If a Decision Node `D` contains a Constraint Node `C` with no constraints and a single Decision Node `E`, `E`'s Constraint Nodes can be added to `D` and `C` removed. This collapses the result of converting constraints like `OR(X, OR(Y, Z))`
