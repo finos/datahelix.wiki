@@ -26,9 +26,20 @@ Every **Decision Tree** is rooted by a single Constraint Node.
 
 Given a set of input constraints, we can build an equivalent Decision Tree.
 
-First, we normalise the input constraints by applying a number of logical equivalences. Each equivalence consumes one constraint and outputs a set of replacement constraints.
+One process involved in this is **constraint normalisation**. We transform constraints by applying a number of logical equivalences. Each equivalence consumes one constraint and outputs a set of replacement constraints.
 
 * `¬¬X` => `[ X ]`
 * `AND(X, Y)` => `[ X, Y ]`
 * `¬OR(X, Y, ...)` => `[ ¬X, ¬Y, ... ]`
 * `¬AND(X, Y, ...)` => `[ OR(¬X, ¬Y, ...) ]`
+* `¬IF(X, Y)` => `[ X, ¬Y ]`
+* `¬IFELSE(X, Y, Z)` => `[ OR(AND(X, ¬Y), AND(¬X, ¬Z)) ]`
+
+We can convert a set of constraints to a Constraint Node as follows:
+
+1. Normalise the set of constraints
+2. Take each constraint in sequence:
+    * If the constraint is atomic, add to the Constraint Node
+    * If the constraint is an `OR`, add a Decision Node. Convert the operands of the OR into Constraint Nodes
+    * If the constraint is an `IF(X, Y)`, add a Decision Node with two Constraint Nodes. One is converted from `AND(X, Y)`, the other from `¬X`
+    * If the constraint is an `IFELSE(X, Y, Z)`, add a Decision Node with two Constraint Nodes. One is converted from `AND(X, Y)`, the other from `AND(¬X, Z)`
