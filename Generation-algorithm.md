@@ -20,7 +20,7 @@ An **atomic** constraint is defined as either:
 * Constraint Nodes contain atomic constraints and a set of decision nodes, and are satisfied by an data entry if it satifies all atomic constraints and decision nodes.
 * Decision Nodes contain Constraint Nodes, and are satisfied if at least one Constraint Node is satisfied.
 
-Every **Decision Tree** is rooted by a single Constraint Node.
+Every Decision Tree is rooted by a single Constraint Node.
 
 ## Derivation
 
