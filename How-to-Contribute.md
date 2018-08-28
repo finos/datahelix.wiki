@@ -61,6 +61,9 @@ Check out the [full issues list](https://github.com/ScottLogic/data-engineering-
 To improve the chances to get a pull request merged you should select an issue that is labelled with the [`help-wanted`](https://github.com/ScottLogic/data-engineering-generator/labels/help-wanted) or [`bug`](https://github.com/ScottLogic/data-engineering-generator/labels/bug) labels. If the issue you want to work on is not labelled with `help-wanted` or `bug`, you can start a conversation with the issue owner asking whether an external contribution will be considered.
 
 ## Packaging
+- 
+- 
+-
 
 
 ## Suggestions
