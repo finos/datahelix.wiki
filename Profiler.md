@@ -82,11 +82,10 @@ The types of each value could be detected as:
 
 
 The detected types for each field and their confidence levels would be something like:
-
+```
 {Integer, 100%}
-
 {First name, 90%}, {Male first name 8%}, {Female first name, 2%}
-
+```
 
 #### Second level analysis ( on all of a field's values )
 This could also be done with a "classifier" ( or similar ) which takes an array of values, so the design would stay the same as before.
@@ -98,17 +97,18 @@ Some further research is required for achieving this. It is necessary to read mo
 Some basic analysis has been experimented, which consists on grouping data by pair of columns. By doing that you can count the number of groups, and, if they are not many, a potential relation has been found.
 Scala and Spark contain some built in functionality which has already been analysed:
 
-FPGrowth and AssociationRules
+##### FPGrowth and AssociationRules
 
 This method is useful for identifying IF .. THEN .. relationships which have one consequent. First FPGrowth is used to generate a set of frequent items from the data, and then we feed the association rules algorithm with them. After running some test code, the results are data values which are likely to appear together, which is not exactly what we are looking for, since we cannot distinguish one field from the other by just looking at values.
-Output example (format: `antecedent => consequent, confidence`):
 
+Output example (format: `antecedent => consequent, confidence`):
+```
 [6]=> [GeForce GTX 1060 6GB],1.0
 [GeForce GTX 1080 Ti]=> [11],1.0
 [4]=> [GeForce GTX 1050 Ti],0.8571428571428571
 [1.61,8]=> [GeForce GTX 1070 Ti],0.8333333333333334
+```
 
-
-Linear regression
+##### Linear regression
 
 Only useful for numerical values. Given a set of values X1, X2 and X3, and a fourth value Y, find the set of coefficients (C1,C2,C3) which will satisfy the following function: C1*X1 + C2*X2 + C3*X3 = Y. These coefficients will then allow us to predict ( with a certain level of confidence ) the value of the field Y for any (X1, X2, X3) values (X1, X2 and X3 being values from three different fields).
