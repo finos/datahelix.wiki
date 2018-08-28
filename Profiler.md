@@ -34,7 +34,11 @@ In the future, Classifiers and Facts can be organised in a hierarchy, but in an 
 Classifiers will implement a simple Scala trait:
 ```SCALA
 trait Classifier {
-def classify ( input : String ) : Seq[SemanticType]
+    val semanticType: SemanticType
+    def matches(input: String): Boolean
+    def classify ( input : String ) : Option[SemanticType] = {
+        if (matches(input)) Some(semanticType) else None
+    }
 }
 ```
 The trait will have a single method which will return a sequence of matching semantic types.
