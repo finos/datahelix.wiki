@@ -4,7 +4,7 @@
 * [[Vision]]
 * [[Personas]]
 * [[Data profiles]]
-  * [[Constraints|Constraint grammar]]
+  * [[Constraints|Constraints]]
   * [[Schema|Profile schema]]
 * [[User Interface(s)]]
 * [[Profiler]]
