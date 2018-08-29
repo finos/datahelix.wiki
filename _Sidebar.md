@@ -3,7 +3,7 @@
 **Design**
 * [[Vision]]
 * [[Personas]]
-* [[Profile Schema]]
+* [[Data profiles]]
   * [[Version 3]]
 * [[User Interface(s)]]
 * [[Profiler]]
