@@ -8,6 +8,10 @@ Profile rules are expressed in a recursive grammar with the following operators,
 * `IF(X, Y)` is satisfied if `X` and `Y` are satisfied, or if `¬X` is satisfied
 * `IFELSE(X, Y, Z)` is satisfied if `X` and `Y` are satisfied, or if `¬X` and `Z` are satisfied
 
+Potential future constraints:
+
+* `IFF(X, Y)` is satisfied if `X` and `Y` are satisfied, or if `¬X` and `¬Y` are satisfied
+
 # Atomic constraints
 
 An **atomic** constraint is defined as either:
