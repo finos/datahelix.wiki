@@ -2,6 +2,7 @@
 ```javascript
 {
 	"schemaVersion": "v3",
+	"description": "description of profile",
 	"fields":
 	[
 		{ "name": "id" },
