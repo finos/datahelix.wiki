@@ -2,7 +2,7 @@
 ```javascript
 {
 	"schemaVersion": "v3",
-	"description": "description of profile",
+	"description": "A dataset about financial products",
 	"fields":
 	[
 		{ "name": "id" },
@@ -56,7 +56,8 @@
 # Constituent objects
 
 ## Profile
-* `"fields"`: a set of `Field` objects
+* `"description"`: A description of what data the profile is modelling
+* `"fields"`: A set of `Field` objects
 * `"rules"`: A set of objects, each either a `Rule` object or a `Constraint` object. If a `Constraint` object is supplied, it is implicitly interpreted as a `Rule`, with a description automatically generated from the constraint itself.
 
 ## Field
