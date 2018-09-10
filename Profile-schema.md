@@ -88,18 +88,52 @@ While it's not prohibited, wrapping conditional constraints in any other kind of
 # Atomic constraint types
 This list is not fixed. We expect to add constraint types frequently.
 
+General constraints
 - `equalTo`
   - `{ "field": "type", "is": "equalTo", "value": "X_092" }`
 - `inSet`
-  - `{ "field": "type", "is": "inSet", "values": [ "X_092", "X_094" ] }`
-- `matchingRegex`
-  - `{ "field": "type", "is": "matchingRegex", "value": "X_0\d+" }`
-- `greaterThan`
-  - `{ "field": "price", "is": "greaterThan", "value": "0" }`
-- `greaterThanOrEqualTo`
-  - `{ "field": "price", "is": "greaterThanOrEqualTo", "value": "0" }`
+  - `{ "field": "type", "is": "inSet", "values": [ "X_092", "X_094" ] }` 
 - `null`
   - `{ "field": "price", "is": "null" }`
 - `ofType`
   - `{ "field": "price", "is": "ofType", "value": "string" }`
   - valid values: `numeric` / `string` / `temporal`
+- `formattedAs`
+  - Value must be a string recognised by Java's String.format method
+  - May be used by the output serialiser if possible
+  - `{ "field": "price", "formattedAs": "%.5s" }`
+  
+  
+String constraints
+- `matchingRegex`
+  - `{ "field": "name", "is": "matchingRegex", "value": "[a-z]{0, 10}" }`  
+- `ofLength`
+  - `{ "field": "name", "is": "ofLength", "value": 5 }`  
+- `longerThan`
+  - `{ "field": "name", "is": "longerThan", "value": 3 }`  
+- `shorterThan`
+  - `{ "field": "name", "is": "shorterThan", "value": 3 }`   
+
+  
+Numeric constraints
+- `greaterThan`
+  - `{ "field": "price", "is": "greaterThan", "value": 0 }`
+- `greaterThanOrEqualTo`
+  - `{ "field": "price", "is": "greaterThanOrEqualTo", "value": 0 }`
+- `lessThan`
+  - `{ "field": "price", "is": "lessThan", "value": 0 }`
+- `lessThanOrEqualTo`
+  - `{ "field": "price", "is": "lessThanOrEqualTo", "value": 0 }`
+
+  
+Temporal constraints  
+- `after`
+  - `{ "field": "date", "is": "after", "value": "2018-09-01" }`
+- `afterOrAt`
+  - `{ "field": "date", "is": "afterOrAt", "value": "2018-09-01" }`
+- `before`
+  - `{ "field": "date", "is": "before", "value": "2018-09-01" }`
+- `beforeOrAt`
+  - `{ "field": "date", "is": "beforeOrAt", "value": "2018-09-01" }`
+  
+  
