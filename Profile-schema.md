@@ -44,7 +44,7 @@
 			"then": {
 				"allOf": [
 					{ "field": "tariff", "is": "null" },
-					{ "field": "time", "is": "greaterThan", "value": "2014-01-01" }
+					{ "field": "time", "is": "after", "value": "2014-01-01" }
 				]
 			},
 			"else": { "not": { "field": "tariff", "is": "null" } }
