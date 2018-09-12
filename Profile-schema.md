@@ -37,8 +37,8 @@
 		{
 			"if": {
 				"anyOf": [
-					{ "field": "type", "is": "equalTo", "value": "USA" },
-					{ "field": "type", "is": "null" }
+					{ "field": "country", "is": "equalTo", "value": "USA" },
+					{ "field": "country", "is": "null" }
 				]
 			},
 			"then": {
