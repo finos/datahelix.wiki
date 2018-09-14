@@ -1,12 +1,12 @@
-# 1) Decision tree generation
+# Decision tree generation
 
 Given a set of rules, generate a [decision tree](../Decision-tree).
 
-# 2) Partitioning
+# Partitioning
 
-TBC
+(Once [#81](/ScottLogic/data-engineering-generator/issues/81) is completed)
 
-# 3) Constraint reduction
+# Constraint reduction
 
 An interpretation of a decision tree could contain several atomic constraints related to a single field. To make it easier to reason about these collectively, we **reduce** them into more detailed, holistic objects. These objects are referred to as **fieldspecs**, and can express any restrictions expressed by a constraint. For instance, the constraints:
 
@@ -34,7 +34,7 @@ The reduction algorithm works by converting each constraint into a corresponding
 * The two fieldspecs specify overlapping but compatible restrictions (eg, *X is in [2, 3, 8]* and *X is in [0, 2, 3]*), and the more restrictive interpretation is chosen (eg, *X is in [2, 3]*).
 * The two fieldspecs specify overlapping but incompatible restrictions (eg, *X is greater than 2* and *X is less than 2*), the merge fails and the interpretation of the decision tree is rejected
 
-# 4) Databags
+# Databags
 
 A **databag** is an immutable mapping from fields to outputs, where outputs are a pairing of a *value* and *formatting information* (eg, a date formatting string or a number of decimal places).
 
@@ -47,7 +47,7 @@ Fieldspecs are able to produce streams of databags containing valid values for t
 * A merger that takes multiple streams and applies one of the available [[combination strategies]]
 * A concatenator that takes multiple streams and outputs all the members of each.
 
-# 5) Output
+# Output
 
 Once fieldspecs have generated streams of single-field databags, and databag stream combiners have merged them together, we should have a stream of databags that each contains all the information needed for a single datum. At this point, a serialiser can take each databag in turn and create an output. For instance,
 
