@@ -1,4 +1,4 @@
-# 1) Decision tree
+# 1) Decision tree generation
 
 Given a set of rules, generate a [decision tree](../Decision-tree).
 
