@@ -1,6 +1,6 @@
 # Decision tree generation
 
-Given a set of rules, generate a [decision tree](../Decision-tree).
+Given a set of rules, generate a [decision tree](Decision-tree).
 
 # Partitioning
 
