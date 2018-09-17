@@ -34,3 +34,13 @@ We can convert a set of constraints to a Constraint Node as follows:
 As a post-processing step, we apply simplification steps:
 
 * If a Decision Node `D` contains a Constraint Node `C` with no constraints and a single Decision Node `E`, `E`'s Constraint Nodes can be added to `D` and `C` removed. This collapses the result of converting constraints like `OR(X, OR(Y, Z))`
+
+## Optimisation
+
+If you can identify pairs of sibling, equivalent-valency decision nodes A and B such that for each constraint node in A, there is precisely one mutually satisfiable node in B, you can collapse the decisions.
+
+## Partitioning
+
+The expression of a field may depend on the expression of other fields. For instance, given `X = 3 OR Y = 5`, Y _must_ be 5 if X is not 3; X and Y can be said to *co-vary*. This covariance property is transitive; if X and Y co-vary and Y and Z co-vary, then X and Z also co-vary. Given this definition, it's usually possible to divide a profile's fields into smaller groups of fields that co-vary. This process is called *partitioning*.
+
+The motivation for partitioning is to determine which fields can vary independently of each other so that streams of values can be generated for them independently (and potentially in parallel execution threads) and then recombined by any preferred [combination strategy](Combination-strategy).
