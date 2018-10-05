@@ -3,15 +3,8 @@
 **Design**
 * [[Vision]]
 * [[Personas]]
-* [[Data profiles]]
-  * [[Constraints]]
-  * [[Schema|Profile schema]]
 * [[User Interface(s)]]
 * [[Profiler]]
-* [[Generator]]
-    * [[Terminology|Generator terminology]]
-    * [[Generation algorithm]]
-    * [[Deliberate violation]]
 * [[Validator]]
 * [[Dataset analyser]]
 
