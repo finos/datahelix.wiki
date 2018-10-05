@@ -1,4 +1,4 @@
-The *dataset analyser* measures how comprehensively a dataset reflects the range of possible values allowed by a profile, in ways such as:
+The *dataset analyser* would measure how comprehensively a dataset reflects the range of possible values allowed by a profile, in ways such as:
 
 * Checking whether all possible values of a set-constrained field are populated
 * Checking whether boundary cases are represented (eg, for `X >= 5`, we should expect 5 to appear at least once)
