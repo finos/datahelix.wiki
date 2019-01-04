@@ -1,5 +1,3 @@
-# Open Questions
-
 ## 1 "For multiple fields (or if statements) where fields are set to "is not null" what happens when field data is a contradiction?
 
 > Foo is in set [1,2,3,4]
@@ -35,9 +33,7 @@ Expected: [null], [1], [2], [6], [7]
 but: [1], [2], [null], [1], [6], [null]
 missing: [7]"
 
-# Resolved Questions
-
-## 4 How are soft contradictions handled by the generator?
+## 4 How are soft contradictions handled by the generator? **ANSWERED**
 
 > Scenario: Running a 'inSet' request alongside a contradicting equalTo constraint should fail with an error message
 >      Given there is a field foo
