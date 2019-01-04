@@ -33,7 +33,9 @@ Expected: [null], [1], [2], [6], [7]
 but: [1], [2], [null], [1], [6], [null]
 missing: [7]"
 
-## 4 How are soft contradictions handled by the generator? **ANSWERED**
+## 4 How are contradictions of constraints handled by the generator? **ANSWERED**
+
+In scenarios where conflicting constraints are used across a field, how are these managed?
 
 > Scenario: Running a 'inSet' request alongside a contradicting equalTo constraint should fail with an error message
 >      Given there is a field foo
@@ -45,19 +47,19 @@ missing: [7]"
 >      Then I am presented with an error message
 >        And no data is created
 
-Hard contradiction that cannot create anything
-- Generate an error message?
+This example is a hard contradiction that cannot create anything (items equal to are not in set and vice versa).
+- Do we generate an error message?
 - It's not a syntax error so it's not a profile is invalid.
-- Or do we want to say that it just produces nothing?
+- Do we say that it just produces nothing?
 
 **Answer:**
-we get a null line:
+For these scenarios we get a null line (if null is allowed) as in both sets the commonality is null:
 
-`inSet` a b c (or line of nothing)
-`equalTo` X (or line of nothing)
+> `inSet` a b c (or line of nothing)
+> `equalTo` X (or line of nothing)
 
 - I cannot create in set values because conflict
 - I cannot create equal to value because conflict
 - I can create nothing because that's a common thread
 
-Unless we say `is not null` then it creates no line
+If the field disallows null through `is not null` then no line is created.
