@@ -1,4 +1,4 @@
-## 1 "For multiple fields (or if statements) where fields are set to ""is not null"" what happens when field data is a contradiction?
+## 1 "For multiple fields (or if statements) where fields are set to "is not null" what happens when field data is a contradiction?
 
 Foo is in set [1,2,3,4]
 Foo is equal to ""X""
