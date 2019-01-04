@@ -66,3 +66,7 @@ For these scenarios we get a null line (if null is allowed) as in both sets the 
 - I can create nothing because that's a common thread
 
 If the field disallows null through `is not null` then no line is created.
+
+## 5 How is null, null-ability and the reverse handled.
+
+See issue thread: [https://github.com/ScottLogic/data-engineering-generator/issues/323](https://github.com/ScottLogic/data-engineering-generator/issues/323)
