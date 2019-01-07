@@ -1,4 +1,4 @@
-## 1 "For multiple fields (or if statements) where fields are set to "is not null" what happens when field data constraints result in a contradiction?
+## 1 "For multiple fields (or if statements) where fields are set to "is not null" what happens when field data constraints result in a contradiction? ANSWERED
 
 In scenarios where conflicting constraints used across a field resulting in no line being generated, how are these managed for tables or if statements where the other fields generate data?
 
