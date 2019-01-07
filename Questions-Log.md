@@ -2,15 +2,23 @@
 
 In scenarios where conflicting constraints used across a field resulting in no line being generated, how are these managed for tables or if statements where the other fields generate data?
 
-> Foo is in set [1,2,3,4]
-> Foo is equal to ""X""
-> Foo can not be null
-> Bar is in set [""a"", ""b"", ""c""]
-> If Bar equals 1 then ""a"" else ""b""
+```
+Foo is in set [1,2,3,4]
+Foo is equal to "X"
+Foo can not be null
+Bar is in set ["a", "b", "c"]
+If Bar equal to 1 then Bar equal to "a" else Bar equal to "b"
+```
 
 individually the fields work but when tied together we cannot create anything for foo (not allowed empty lines) so no lines are produced.
 - Do we error?
 - Do we just create nothing and loose the Bar values?"
+
+Review as at 07/01/2018:
+* Currently we would (and should) produce no rows of data
+* Currently the validator wont detect errors like the above. Even if it would there would likely be many other scenarios that it would not detect.
+* The process of detecting errors like above will require phases of changes to the validator; initial phases would detect simpler contradictions. The concern is that more complex contradictions would not be identified, however the user could still benefit from the detection for simpler profiles.
+* The validator should be extended as described above, the task to improve the validator is #383
 
 ## 2 "How do we select interesting values from a set?
 
