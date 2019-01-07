@@ -30,6 +30,13 @@ Currently in interesting generation mode we select the first two items from memo
 > - Special or unusual Characters
 > - Formatting variations
 
+Review as at 07/01/2019
+* Sets are a heterogeneous collection of values, they can be a mix of various types
+* If there is a set of integer values [1, 2, 3, 4], i might expect that 1 and 4 are interesting, as they would be for numeric ranges (the lower and upper bounds would be considered interesting).
+* For generating test data the above statement is valid
+* Sets do not define a range, they are soup of valid values
+* The set of data could be emitted in any order [2, 1, 4, 3]
+
 ## 3 Should duplicate values from multiple sets be ignored in interesting mode?
 
 >  {
