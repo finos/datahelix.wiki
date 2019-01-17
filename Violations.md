@@ -56,12 +56,12 @@
 ### Actions
 1. Documentation regarding the new strategy and its benefits and drawbacks _(publish the above)_
 1. Update `generateTestCases` to emit one file of data and produce the trace file by default _(to be confirmed)_
-1. Develop changes to cucumber testing framework to permit testing of violated data - #426
+1. Develop changes to cucumber testing framework to permit testing of violated data - [#426](https://github.com/ScottLogic/data-engineering-generator/issues/426)
 1. Eliminate contradictions as early as possible to prevent excessive back-tracking
 
 ## Implications for test
 
-* Cucumber tests will need to be created to assert violations work as expected. Framework doesn't support switching to this mode yet, see  - #426.
+* Cucumber tests will need to be created to assert violations work as expected. Framework doesn't support switching to this mode yet, see  - [#426](https://github.com/ScottLogic/data-engineering-generator/issues/426).
 
 ## Implications for users
 * Documentation required, explanation of use cases
