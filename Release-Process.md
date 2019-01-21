@@ -1,10 +1,28 @@
 This page describes how we use branches and tags with every new release.
 
-**Example**
+1. Releases are always made from the `master` branch
+1. Releases are tagged by GitHub for the release version
+1. IntelliJ is used to build the artifacts for the release
+1. For simplicity both `schemas` and `generator` projects will be 'build' for every release - even if only one has changed.
+1. The artifacts are uploaded to the release page in GitHub
+1. The release page will detail the changes since the previous release
 
-1. A release branch is created: `release/1.14`.
-2. The project is functionally and smoke tested with a build from that branch.
-3. Any critical issues should have fixed delivered to both `master` and `release/1.14` and properly verified with step 2.
-4. When there are no more additional critical issues, a release tag `1.14.0` is created.
-5. Project is built from the `1.14.0` tag and available.
-6. Any further recovery builds should be from commits on the `release/1.14` branch and patch versions should be used: `1.14.1`, `1.14.2`, etc.
+Setting up IntelliJ to produce the artifacts:
+This presumes there are no artifacts setup already,
+
+1. Click `File` | `Project Structure...`
+1. Click `Artifacts`
+1. Click `+`, choose `JAR` then `From module with dependencies...`
+1. Select the `generator` project in the `Module` dropdown
+1. Select the `App` class as the `Main Class`
+1. Change the Directory for META-INF... to _&lt;repo path&gt;_\generator\src\main\java to _&lt;repo path&gt;_\generator\src\main\resources
+1. Click `OK`
+1. Click `+`, choose `JAR` then `From module with dependencies...`
+1. Select the `schemas` project in the `Module` dropdown
+1. Click `OK`
+1. Click `OK` to close the `Project Structure` window
+
+IntelliJ is now configured, to build the artifacts:
+1. Click `Build` | `Build Artifacts...`
+1. Click `All Artifacts` | `Build`
+1. You'll find the files here: _&lt;repo path&gt;_\classes\artifacts\schemas and _&lt;repo path&gt;_\classes\artifacts\generator
