@@ -16,8 +16,7 @@
 ## Proposal, what it could/should do
 
 ### Regardless of approach (do for any selected option):
-1. Change the violation data production to emit all data to one file together with a trace file which can detail which field, rule and constraint has been violated (to be confirmed)
-1. Ensure the manifest file is created first, so the user can see what will be produced and 'see' progress.
+1. Ensure the manifest file is created first, so the user can see what will be produced and 'see' progress. _(done)_
 
 ### Option (a) Brute-force violation
 1. Update the process to calculate _n_ rows of valid data for the given profile. For each row:
@@ -54,10 +53,9 @@
 **Proposal** use Option (b) 'profile-lead violation' as this is more logically correct and produce a wider range or accurate data.
 
 ### Actions
-1. Documentation regarding the new strategy and its benefits and drawbacks _(publish the above)_
-1. Update `generateTestCases` to emit one file of data and produce the trace file by default _(to be confirmed)_
+1. Documentation regarding the new strategy and its benefits and drawbacks _(done, this document)_
 1. Develop changes to cucumber testing framework to permit testing of violated data - [#426](https://github.com/ScottLogic/data-engineering-generator/issues/426)
-1. Eliminate contradictions as early as possible to prevent excessive back-tracking
+1. Eliminate contradictions as early as possible to prevent excessive back-tracking _(ongoing task)_
 
 ## Implications for test
 
