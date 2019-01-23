@@ -32,8 +32,11 @@ The description should mention:
 
 A good example is:
 > Description: Update generator to do XXX
+
 > Changes: Refactored XXX, Introduced YYY, Changed ZZZ to behave differently
+
 > Issues: Resolves #123, Related to #456
+
 > Quality: Introduced tests for XX, YY and ZZ
 
 ## Issues
