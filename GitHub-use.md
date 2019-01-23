@@ -1,0 +1,5 @@
+- Branching
+- Pull requests
+- Issues
+- Workflow
+- Responsibilities
