@@ -1,15 +1,15 @@
 ## Branching
 Branches should be created with the following format:
 
-   `IssueId-ShortDescription`
+>   `IssueId-ShortDescription`
 
 Where
-- Id is the number of the issue
-- ShortDescription is a short description of the feature
+- `Id` is the number of the issue
+- `ShortDescription` is a short description of the feature
 
 For example
 
-   `123-feature-abcd`
+>  `123-feature-abcd`
 
 Branches should be short lived and focused to, ideally, one change at a time. Where multiple changes/issues are referenced, the primary/initial ticket reference should be included in the branch name.
 
