@@ -33,24 +33,23 @@ The description should mention:
 - Which issue/s are being resolved or are related to the changes.
 
 A good example is:
-```
-Description
-Update generator to do XXX
 
-Changes
-Refactored XXX
-Introduced YYY
-Changed ZZZ to behave differently
-
-Issues
-Resolves #123
-Relates to #456
-
-Quality review
-- [x] Scenario XX, tests created
-- [x] Scenario YY, tested manually
-- [ ] Scenario YY
-```
+> #### Description
+> Update generator to do XXX
+> 
+> #### Changes
+> Refactored XXX
+> Introduced YYY
+> Changed ZZZ to behave differently
+> 
+> #### Issues
+> Resolves #123
+> Relates to #456
+> 
+> #### Quality review
+> - [x] Scenario XX, tests created
+> - [x] Scenario YY, tested manually
+> - [ ] Scenario YY
 
 ## Issues
 ## Workflow
