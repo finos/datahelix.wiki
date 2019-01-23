@@ -22,7 +22,7 @@ Branches can be rebased by the author if only used by the author. Branches shoul
 ## Pull requests
 Pull requests should be created once the author is ready for reviews from other contributors.
 
-Pull requests should be closed or merged promptly. Branches should be deleted as the PR is merged. If the PR is closed the branch should be deleted if the changes are refused or being discarded for any reason.
+Pull requests should be closed or merged promptly. Branches should be deleted as the pull request is merged. If the pull request is closed the branch should be deleted if the changes are refused or being discarded for any reason.
 
 Pull requests should be reviewed for correctness, quality, and performance considerations. The solution should be built and all tests should be run, if either fails in part or in whole the PR should not be merged until the issues are resolved.
 
@@ -33,13 +33,24 @@ The description should mention:
 - Which issue/s are being resolved or are related to the changes.
 
 A good example is:
-> Description: Update generator to do XXX
+```
+Description
+Update generator to do XXX
 
-> Changes: Refactored XXX, Introduced YYY, Changed ZZZ to behave differently
+Changes
+Refactored XXX
+Introduced YYY
+Changed ZZZ to behave differently
 
-> Issues: Resolves #123, Related to #456
+Issues
+Resolves #123
+Relates to #456
 
-> Quality: Introduced tests for XX, YY and ZZ
+Quality review
+- [x] Scenario XX, tests created
+- [x] Scenario YY, tested manually
+- [ ] Scenario YY
+```
 
 ## Issues
 ## Workflow
