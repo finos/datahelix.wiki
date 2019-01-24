@@ -1,3 +1,5 @@
+This document augments the [CONTRIBUTING.md](https://github.com/ScottLogic/datahelix/blob/master/.github/CONTRIBUTING.md) document in the repository.
+
 ## Branching
 Branches should be created with the following format:
 
@@ -22,7 +24,7 @@ Pull requests should be created once the author is ready for reviews from other 
 
 Pull requests should be closed or merged promptly. Branches should be deleted as the pull request is merged. If the pull request is closed the branch should be deleted if the changes are refused or being discarded for any reason.
 
-Pull requests should be reviewed for correctness, quality, and performance considerations. The solution should be built and all tests should be run, if either fails in part or in whole the PR should not be merged until the issues are resolved.
+Pull requests should be reviewed for correctness, quality, and performance considerations, see responsibilities below. The solution should be built and all tests should be run, if either fails in part or in whole the PR should not be merged until the issues are resolved.
 
 The description should mention:
 - A description of what the purpose of the changes are
