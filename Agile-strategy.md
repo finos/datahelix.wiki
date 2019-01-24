@@ -16,13 +16,13 @@ The following meetings will occur as defined:
 
 | Meeting | Purpose | Duration | When | Attendees |
 | ---- | ---- | ---- | ---- | ---- |
-| **Daily stand-ups** | Review the progress of tickets in the sprint, identify blocking/concerns early | &lt; 20 minutes | Daily | Developers, Testers |
-| **Planning** | Review the recorded issues that should be addressed in the sprint [including any not completed previously], what the duration should be and what resources are required to complete it. Devise a goal for the sprint | 1-2 hours | before the sprint starts | Developers, Testers, [optional: Stakeholders]
-| **Retrospective** | Review the sprint, what went well, what could be improved, what was and wasn't achieved. Were the goals of the sprint met | 1-2 hours | last day of the sprint | Developers, Testers |
+| **Daily stand-ups** | Review the progress of tickets on the board, identify blocking/concerns early | &lt; 20 minutes | Daily | Developers, Testers |
+| **Planning** | Review the recorded issues that should be addressed in the next sprint/kanban-period [including any not completed previously], what the duration should be and what resources are required to complete it. Devise a goal for the sprint/milestone | 1-2 hours | before the sprint/kanban-period starts | Developers, Testers, [optional: Stakeholders]
+| **Retrospective** | Review the sprint/kanban-period, what went well, what could be improved, what was and wasn't achieved. Were the goals of the sprint/milestone met | 1-2 hours | last day of the sprint/kanban-period | Developers, Testers |
 | **Backlog grooming** | Review the tickets in the backlog, assign a priority, review complexity, ensure correctness, assign milestone/s. Break ticket down if too complex/broad | 2 hours max | monthly | Developers, Testers, [optional: Stakeholders] |
 
 ### Daily stand-ups
-This is where the tickets in the sprint will be reviewed (normally by walking the In progress and Blocked on the board):
+This is where the tickets on the board will be reviewed (normally by walking the In progress and Blocked on the board):
 * Progress of each task (identifying any blockers)
 * Status of blocked tickets (identifying whether it will be unblocked soon)
 
@@ -35,12 +35,12 @@ This is where the following will be assessed and produced:
 * Project in GitHub created, tickets assigned to the project
 
 ### Retrospective
-This is the activity where the current sprint is reviewed, things that went well are identified, and areas for improvement are identified and discussed. Everyone should be given equal say and no area for improvement should be discarded. Actions given areas for improvement should be considered on their merit and assigned an appropriate priority.
+This is the activity where the current sprint/milestone is reviewed, things that went well are identified, and areas for improvement are identified and discussed. Everyone should be given equal say and no area for improvement should be discarded. Actions given areas for improvement should be considered on their merit and assigned an appropriate priority.
 
 * Actions from retrospectives should be created as issues within GitHub for action given the appropriate priority
 
 ### Backlog grooming
-This is where all tasks that are not in a sprint are reviewed and either:
+This is where all tasks that are not on an active board are reviewed and either:
 * **Closed** if the issue/request is no longer valid - with some explanation
 * **Split** into smaller parts (if simple to achieve in the meeting)
 * **Assigned** to someone for further investigation, clarification or to be split into smaller parts
