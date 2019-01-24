@@ -13,7 +13,7 @@
 * [[Development Process]]
 * [[Issue Tracking]]
 * [[Release Process]]
-* [Questions Log](https://github.com/ScottLogic/data-engineering-generator/wiki/Questions-Log)
+* [Questions Log](https://github.com/ScottLogic/datahelix/wiki/Questions-Log)
 
 **Contributing**
 * [[How to Contribute]]
