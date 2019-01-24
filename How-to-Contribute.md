@@ -1,7 +1,7 @@
 # Contributing to Code
 There are many ways to contribute to the DataHelix project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
 
-After cloning and building the repo, check out the [issues list](https://github.com/ScottLogic/datahelix/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+). Issues labelled [`good-first-issue`](https://github.com/ScottLogic/datahelix/labels/good-first-issue) are good candidates to pick up if you are in the code for the first time.
+After cloning and building the repo, check out the [issues list](https://github.com/ScottLogic/datahelix/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+).
 
 ## Build and Run
 
