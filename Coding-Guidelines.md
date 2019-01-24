@@ -52,5 +52,10 @@ A good example is:
 > - [ ] Scenario YY
 
 ## Issues
+TODO: ?? issue log?
+
 ## Workflow
 ## Responsibilities
+TODO: testing/verifying/quality of outcome
+TODO: updating documentation
+TODO: quality of codebase
