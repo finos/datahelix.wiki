@@ -6,6 +6,7 @@ This document outlines how the team of developers and testers work with the Data
 * GitHub does not (natively) support pointing of tickets, therefore velocity and sprint 'size' can be more difficult to predict and report on
 * A sprint will be expressed as a discrete project in GitHub, the project will describe the goals for the project.
 * Only one GitHub project (sprint) will be active at any one time
+* Kanban will be used (with retrospectives and milestones) where sprints are deemed inappropriate
 
 Projects will be used to demonstrate to external contributors what is being worked on presently within Scott Logic to aid in clarity and help prevent conflicts when merging changes, or in design approaches.
 
@@ -16,8 +17,8 @@ The following meetings will occur as defined:
 | Meeting | Purpose | Duration | When | Attendees |
 | ---- | ---- | ---- | ---- | ---- |
 | **Daily stand-ups** | Review the progress of tickets in the sprint, identify blocking/concerns early | &lt; 20 minutes | Daily | Developers, Testers |
-| **Sprint planning** | Review the recorded issues that should be addressed in the sprint [including any not completed previously], what the duration should be and what resources are required to complete it. Devise a goal for the sprint | 1-2 hours | before the sprint starts | Developers, Testers, [optional: Stakeholders]
-| **Sprint retrospective** | Review the sprint, what went well, what could be improved, what was and wasn't achieved. Were the goals of the sprint met | 1-2 hours | last day of the sprint | Developers, Testers |
+| **planning** | Review the recorded issues that should be addressed in the sprint [including any not completed previously], what the duration should be and what resources are required to complete it. Devise a goal for the sprint | 1-2 hours | before the sprint starts | Developers, Testers, [optional: Stakeholders]
+| **retrospective** | Review the sprint, what went well, what could be improved, what was and wasn't achieved. Were the goals of the sprint met | 1-2 hours | last day of the sprint | Developers, Testers |
 | **Backlog grooming** | Review the tickets in the backlog, assign a priority, review complexity, ensure correctness, assign milestone/s. Break ticket down if too complex/broad | 2 hours max | monthly | Developers, Testers, [optional: Stakeholders] |
 
 ### Daily stand-ups
@@ -25,7 +26,7 @@ This is where the tickets in the sprint will be reviewed (normally by walking th
 * Progress of each task (identifying any blockers)
 * Status of blocked tickets (identifying whether it will be unblocked soon)
 
-### Sprint planning
+### Planning
 This is where the following will be assessed and produced:
 * Consideration and agreement of the goal for the next period
 * Consideration of the tasks required to achieve the goal
@@ -33,7 +34,7 @@ This is where the following will be assessed and produced:
 * Reconsideration of the goal or duration as appropriate for the other to be achieved
 * Project in GitHub created, tickets assigned to the project
 
-### Sprint retrospective
+### Retrospective
 This is the activity where the current sprint is reviewed, things that went well are identified, and areas for improvement are identified and discussed. Everyone should be given equal say and no area for improvement should be discarded. Actions given areas for improvement should be considered on their merit and assigned an appropriate priority.
 
 * Actions from retrospectives should be created as issues within GitHub for action given the appropriate priority
