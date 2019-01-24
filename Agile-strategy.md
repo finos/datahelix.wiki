@@ -1,4 +1,4 @@
-This document outlines how the team of developers and testers work with the data generator project (including all of its products). 
+This document outlines how the team of developers and testers work with the DataHelix project (including all of its products). 
 
 ## Key concepts/decisions
 * Sprints, when used are not fixed to a single length. It can vary per sprint goal (e.g. if there is investigatory work, or a bug-fix-sprint)
