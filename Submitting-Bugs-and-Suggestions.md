@@ -33,7 +33,5 @@ Please remember to do the following:
 
 Don't feel bad if we can't reproduce the issue and ask for more information!
 
-Finally, this is our [[issue tracking]] work flow that describes what happens once you submitted an issue.
-
 ## Contributing Fixes
 If you are interested in fixing issues and contributing directly to the code base, please see the document [[How to Contribute]].
