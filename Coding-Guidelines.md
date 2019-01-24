@@ -94,6 +94,7 @@ In addition the following labels will be used to clarify the importance or statu
 Issues can have the medium-priority label and one other priority label to provide a greater detail on the importance of the issue (i.e. medium-priority & low-priority implies that its more important than a low-priority ticket).
 
 ## Responsibilities
-TODO: testing/verifying/quality of outcome
-TODO: updating documentation
-TODO: quality of codebase
+
+* TODO: testing/verifying/quality of outcome
+* TODO: updating documentation
+* TODO: quality of codebase
