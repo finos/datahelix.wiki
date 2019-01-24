@@ -1,6 +1,6 @@
-So Who do we see engaging with the Data Generator ...
+So Who do we see engaging with the DataHelix generator ...
 
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Man_Beard.png) | Name: Chris Delphi<br/><br/>Role: Tester for Metal Market Trading<br/><br/> "_I want to generate a data set of test cases to prove a &nbsp; &nbsp; &nbsp; &nbsp; <br/> system's validation capability_" |
+| ![](https://github.com/ScottLogic/datahelix/blob/master/wikiimages/Persona_Man_Beard.png) | Name: Chris Delphi<br/><br/>Role: Tester for Metal Market Trading<br/><br/> "_I want to generate a data set of test cases to prove a &nbsp; &nbsp; &nbsp; &nbsp; <br/> system's validation capability_" |
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `WEB UI` `GENERATOR`                    |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
@@ -9,7 +9,7 @@ So Who do we see engaging with the Data Generator ...
 
 <BR/>
 
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Big_Hair.png) | Name: Isabella Triest<br/><br/>Role: Performance/Load Tester for Rarinson Graphic Cards<br/><br/> "_I want to Load test my system with an arbitrarily large <br/> input data set to test non-functional requirements_"|
+| ![](https://github.com/ScottLogic/datahelix/blob/master/wikiimages/Persona_Woman_Big_Hair.png) | Name: Isabella Triest<br/><br/>Role: Performance/Load Tester for Rarinson Graphic Cards<br/><br/> "_I want to Load test my system with an arbitrarily large <br/> input data set to test non-functional requirements_"|
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `WEB UI` `GENERATOR`                    |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
@@ -18,7 +18,7 @@ So Who do we see engaging with the Data Generator ...
 
 <BR/>
 
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Red_Hair.png) | Name: Natalie Hellmans<br/><br/>Role: Sales Person for Dansun Dry Goods<br/><br/> "_I want sample data to document our API responses &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <BR/> allowing format to be confirmed by existing users or <BR/> potential users in the sales pipeline_"|
+| ![](https://github.com/ScottLogic/datahelix/blob/master/wikiimages/Persona_Woman_Red_Hair.png) | Name: Natalie Hellmans<br/><br/>Role: Sales Person for Dansun Dry Goods<br/><br/> "_I want sample data to document our API responses &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <BR/> allowing format to be confirmed by existing users or <BR/> potential users in the sales pipeline_"|
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `PROFILER` `WEB UI` `GENERATOR`         |
 | **JSON Profile Source**          | `PROFILER` `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
@@ -27,7 +27,7 @@ So Who do we see engaging with the Data Generator ...
 
 <BR/>
 
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Glasses.png) | Name: Susan Gurr<br/><br/>Role: Developer at Atrium Financial Services<br/><br/> "_I want sample data I can return from a non-production &nbsp; &nbsp; <br/> version of an  API_"|
+| ![](https://github.com/ScottLogic/datahelix/blob/master/wikiimages/Persona_Woman_Glasses.png) | Name: Susan Gurr<br/><br/>Role: Developer at Atrium Financial Services<br/><br/> "_I want sample data I can return from a non-production &nbsp; &nbsp; <br/> version of an  API_"|
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `WEB UI` `GENERATOR`         |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
@@ -36,7 +36,7 @@ So Who do we see engaging with the Data Generator ...
 
 <BR/>
 
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Man_Chinstrap_Beard.png) | Name: Trevor Isieke<br/><br/>Role: Analyst Developer for Premium Market Insights<br/><br/> "_I want to validate data against known third party <br/> specifications_"|
+| ![](https://github.com/ScottLogic/datahelix/blob/master/wikiimages/Persona_Man_Chinstrap_Beard.png) | Name: Trevor Isieke<br/><br/>Role: Analyst Developer for Premium Market Insights<br/><br/> "_I want to validate data against known third party <br/> specifications_"|
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `WEB UI` `GENERATOR` `VALIDATOR`        |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
@@ -45,7 +45,7 @@ So Who do we see engaging with the Data Generator ...
 
 <BR/>
 
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Man_Dodgy_Beard.PNG) | Name: Pavel Danse<br/><br/>Role: Tester at Callum End Private Bank<br/><br/> "_I want to generate a combinatorically exhaustive <br/> set of data, for testing an API's robustness for my risk <br/> intolerant bank_"|
+| ![](https://github.com/ScottLogic/datahelix/blob/master/wikiimages/Persona_Man_Dodgy_Beard.PNG) | Name: Pavel Danse<br/><br/>Role: Tester at Callum End Private Bank<br/><br/> "_I want to generate a combinatorically exhaustive <br/> set of data, for testing an API's robustness for my risk <br/> intolerant bank_"|
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `WEB UI` `GENERATOR` `VALIDATOR`        |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
@@ -54,7 +54,7 @@ So Who do we see engaging with the Data Generator ...
 
 <BR/>
 
-| ![](https://github.com/ScottLogic/data-engineering-generator/blob/master/wikiimages/Persona_Woman_Black_Hair.png) | Name: Sabine Crest<br/><br/>Role: Tester for Student Results Ltd<br/><br/> "_I want to measure my existing test data's coverage against <br/> the range of possible data_" |
+| ![](https://github.com/ScottLogic/datahelix/blob/master/wikiimages/Persona_Woman_Black_Hair.png) | Name: Sabine Crest<br/><br/>Role: Tester for Student Results Ltd<br/><br/> "_I want to measure my existing test data's coverage against <br/> the range of possible data_" |
 |----------------------------------|:----------------------------------------|
 | **Using Product Functionality**  | `PROFILER` `WEB UI` `VALIDATOR`        |
 | **JSON Profile Source**          | `WEB UI` `MANUAL` `3RD PARTY TRANSFORM` |
