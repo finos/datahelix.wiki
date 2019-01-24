@@ -94,7 +94,13 @@ In addition the following labels will be used to clarify the importance or statu
 Issues can have the medium-priority label and one other priority label to provide a greater detail on the importance of the issue (i.e. medium-priority & low-priority implies that its more important than a low-priority ticket).
 
 ## Responsibilities
-
-* TODO: testing/verifying/quality of outcome
-* TODO: updating documentation
-* TODO: quality of codebase
+All contributors have the following responsibilities when making any change:
+* To ensure changes are verified, ideally with automated tests to assert correct behaviour and prevent regression
+* To create (if appropriate) or update existing documentation related to how the product has changed
+* To ensure a high-grade of quality in the implementation, performance and usability of the product
+   * By adopting design patterns where appropriate
+   * By clearly laying out and naming methods, types and variables
+   * By including comments through the code where it is required to clarify the reason for changes or its behaviour
+   * By ensuring code changes are focused on the problem/issue at hand, and making focused and detailed tickets
+   * By following the practices set out in [CONTRIBUTING.md](https://github.com/ScottLogic/datahelix/blob/master/.github/CONTRIBUTING.md)
+   * By being consistent across the tool in the way things are done
