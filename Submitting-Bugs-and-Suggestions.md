@@ -33,29 +33,5 @@ Please remember to do the following:
 
 Don't feel bad if we can't reproduce the issue and ask for more information!
 
-## Categorisation and Prioritisation
-Issues will be categorised as follows:
-
-| label | meaning |
-| ---- | ---- |
-| bug | Something is supposed to work given the documentation, or did work, and now doesn't |
-| enhancement | Some changes that would improve the usability, functionality or appeal of the product |
-| refactoring | Some changes to improve the quality of the codebase, for maintainability or future features |
-| ux | Some changes to improve the user experience when using or understanding the product |
-
-In addition the following labels will be used to clarify the importance or status of the issue:
-
-| label | meaning |
-| ---- | ---- |
-| blocked | Work cannot progress on this ticket at present, something else must be completed first |
-| duplicate | This issue is identical to another issue, the tickets will be referenced and this one should be closed |
-| for-discussion | This issue requires discussion before it can be moved on, it may be closed as part of the discussion |
-| high-priority | During backlog review it was decided this issue should be addressed ASAP |
-| medium-priority | During backlog review it was decided this issue should be addressed soon |
-| low-priority | During backlog review it was decided this issue should be addressed when time allows |
-| requires-triage | During backlog review it was difficult to understand or prioritise the issue and further information is required, i.e. proving the issue is still relevant |
-
-Issues can have the medium-priority label and one other priority label to provide a greater detail on the importance of the issue (i.e. medium-priority & low-priority implies that its more important than a low-priority ticket).
-
 ## Contributing Fixes
 If you are interested in fixing issues and contributing directly to the code base, please see the document [[How to Contribute]].
