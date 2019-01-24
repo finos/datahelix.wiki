@@ -21,24 +21,10 @@ git clone https://github.com/ScottLogic/datahelix.git
 - Open the repository in your IDE, or run `mvn clean compile test`
 
 ### Run
-- 
-- 
-- 
-
-### Debugging
-- 
-- 
-- 
+- `generate -w=reductive --no-partition "<repository-root>\examples\actor-names\profile.json" "test-profile.csv"`
 
 ### Automated Testing
--
--
--
-
-### Linting
--
--
--
+- You can run all JUnit tests which will also run all the cucumber tests
 
 ## Work Branches
 You should create a personal fork and create feature branches there when you need them.
