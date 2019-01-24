@@ -3,7 +3,6 @@
 **Design**
 * [[Vision]]
 * [[Personas]]
-* [[Dataset analyser]]
 
 **Project Management**
 * [[Roadmap]]
@@ -14,6 +13,5 @@
 * [[How to Contribute]]
 * [[Submitting Bugs and Suggestions]]
 * [[Feedback Channels]]
-* [[Code Organization]]
 * [[Coding Guidelines]]
 * [[Contributor License Agreement]]
