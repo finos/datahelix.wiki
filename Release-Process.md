@@ -1,5 +1,6 @@
 This page describes how we use branches and tags with every new release.
 
+# Background
 1. Releases are always made from the `master` branch
 1. Releases are tagged by GitHub for the release version
 1. IntelliJ is used to build the artifacts for the release
@@ -10,6 +11,7 @@ This page describes how we use branches and tags with every new release.
 Setting up IntelliJ to produce the artifacts:
 This presumes there are no artifacts setup already,
 
+# Creating a release
 1. Click `File` | `Project Structure...`
 1. Click `Artifacts`
 1. Click `+`, choose `JAR` then `From module with dependencies...`
