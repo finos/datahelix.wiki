@@ -17,8 +17,8 @@ The following meetings will occur as defined:
 | Meeting | Purpose | Duration | When | Attendees |
 | ---- | ---- | ---- | ---- | ---- |
 | **Daily stand-ups** | Review the progress of tickets in the sprint, identify blocking/concerns early | &lt; 20 minutes | Daily | Developers, Testers |
-| **planning** | Review the recorded issues that should be addressed in the sprint [including any not completed previously], what the duration should be and what resources are required to complete it. Devise a goal for the sprint | 1-2 hours | before the sprint starts | Developers, Testers, [optional: Stakeholders]
-| **retrospective** | Review the sprint, what went well, what could be improved, what was and wasn't achieved. Were the goals of the sprint met | 1-2 hours | last day of the sprint | Developers, Testers |
+| **Planning** | Review the recorded issues that should be addressed in the sprint [including any not completed previously], what the duration should be and what resources are required to complete it. Devise a goal for the sprint | 1-2 hours | before the sprint starts | Developers, Testers, [optional: Stakeholders]
+| **Retrospective** | Review the sprint, what went well, what could be improved, what was and wasn't achieved. Were the goals of the sprint met | 1-2 hours | last day of the sprint | Developers, Testers |
 | **Backlog grooming** | Review the tickets in the backlog, assign a priority, review complexity, ensure correctness, assign milestone/s. Break ticket down if too complex/broad | 2 hours max | monthly | Developers, Testers, [optional: Stakeholders] |
 
 ### Daily stand-ups
