@@ -51,7 +51,48 @@ A good example is:
 > - [x] Scenario YY, tested manually
 > - [ ] Scenario YY
 
+* The original contributor should request relevant other contributors for review
+* The pull request must be approved by at least one other contributor AND successfully build and pass ALL tests before it can be merged
+* The original contributor should address any review comments and re-request a review if further changes are made
+* The original contributor is responsible for handling any merge conflicts
+* The original contributor is responsible for merging the pull request, deleting the branch and ensuring the issue is closed
+* Pull requests should not be added to the kanban board
+
 ## Workflow
+Tickets should follow the following process:
+1. Issue created with as much detail as possible - see [[Submitting Bugs and Suggestions]]
+1. Issue reviewed as part of the backlog review, a priority (or other category) will be assigned - see below
+   * If required further investigation (requires-triage) or discussion (for-discussion) will be undertaken
+1. Issue brought into kanban backlog - see https://github.com/ScottLogic/datahelix/projects
+1. Issue is picked-up by a contributor and resolved, tests are added/updated, etc. pull-request is created
+1. Pull request is reviewed, tested and quality reviewed, if accepted pull-request is merged, branch deleted and issue is closed. See pull request details above.
+
+New issues may be created to address out-of-scope changes identified during the processing of the original issue, these should follow the above guidelines.
+
+## Categorisation and Prioritisation
+Issues will be categorised as follows:
+
+| label | meaning |
+| ---- | ---- |
+| bug | Something is supposed to work given the documentation, or did work, and now doesn't |
+| enhancement | Some changes that would improve the usability, functionality or appeal of the product |
+| refactoring | Some changes to improve the quality of the codebase, for maintainability or future features |
+| ux | Some changes to improve the user experience when using or understanding the product |
+
+In addition the following labels will be used to clarify the importance or status of the issue:
+
+| label | meaning |
+| ---- | ---- |
+| blocked | Work cannot progress on this ticket at present, something else must be completed first |
+| duplicate | This issue is identical to another issue, the tickets will be referenced and this one should be closed |
+| for-discussion | This issue requires discussion before it can be moved on, it may be closed as part of the discussion |
+| high-priority | During backlog review it was decided this issue should be addressed ASAP |
+| medium-priority | During backlog review it was decided this issue should be addressed soon |
+| low-priority | During backlog review it was decided this issue should be addressed when time allows |
+| requires-triage | During backlog review it was difficult to understand or prioritise the issue and further information is required, i.e. proving the issue is still relevant |
+
+Issues can have the medium-priority label and one other priority label to provide a greater detail on the importance of the issue (i.e. medium-priority & low-priority implies that its more important than a low-priority ticket).
+
 ## Responsibilities
 TODO: testing/verifying/quality of outcome
 TODO: updating documentation
