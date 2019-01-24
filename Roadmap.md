@@ -1,4 +1,3 @@
-# MVP - Milestone 1
 ![](https://github.com/ScottLogic/datahelix/blob/master/wikiimages/DEG%20Overview%20MVP.png)
 
 ## As an analyst I want to specify that a data field ...
