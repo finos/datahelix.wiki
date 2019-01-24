@@ -3,7 +3,6 @@
 **Design**
 * [[Vision]]
 * [[Personas]]
-* [[Validator]]
 * [[Dataset analyser]]
 
 **Project Management**
