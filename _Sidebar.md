@@ -8,7 +8,6 @@
 
 **Project Management**
 * [[Roadmap]]
-* [[Issue Tracking]]
 * [[Release Process]]
 * [[Questions Log]]
 
