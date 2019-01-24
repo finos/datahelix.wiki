@@ -1,7 +1,7 @@
-The Data Engineering Generator Project tracks issues and feature requests using the [GitHub issue tracker](https://github.com/ScottLogic/data-engineering-generator/issues) for the repository. 
+The DataHelix Project tracks issues and feature requests using the [GitHub issue tracker](https://github.com/ScottLogic/datahelix/issues) for the repository. 
 
 ### Before Submitting an Issue
-First, please do a search in [open issues](https://github.com/ScottLogic/data-engineering-generator/issues) to see if the issue or feature request has already been filed. Use this [#TODO query] to search for the most popular feature requests.
+First, please do a search in [open issues](https://github.com/ScottLogic/datahelix/issues) to see if the issue or feature request has already been filed. Use this [#TODO query] to search for the most popular feature requests.
 
 If you find your issue already exists, make relevant comments and add your "+1" comment.
 
