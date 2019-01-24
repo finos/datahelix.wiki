@@ -14,14 +14,11 @@ git clone https://github.com/ScottLogic/datahelix.git
 ```
 
 ### Prerequisites
-- 
-- 
-- 
+- Java v1.8
+- IntelliJ or other Java IDE capable of running JUnit tests
 
 ### Build
-- 
-- 
-- 
+- Open the repository in your IDE, or run `mvn clean compile test`
 
 ### Run
 - 
