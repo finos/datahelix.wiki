@@ -84,7 +84,7 @@ If the field disallows null through `is not null` then no line is created.
 
 ## 5 How is null, null-ability and the reverse handled.
 
-See issue thread: [https://github.com/ScottLogic/data-engineering-generator/issues/323](https://github.com/ScottLogic/data-engineering-generator/issues/323)
+See issue thread: [https://github.com/ScottLogic/datahelix/issues/323](https://github.com/ScottLogic/datahelix/issues/323)
 
 ## 6 How are contradicting constraints for a different type handled? **ANSWERED**
 
