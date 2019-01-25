@@ -1,13 +1,13 @@
-Work in progress
+# Work in progress
 
 Definition of testing tools, Frameworks and methodologies.
 
-# tools
+# Tools
 - junit for unit tests. These are run automatically before any change is merged
 - cucumber and gherkin specs for BDD style automation testing of the generator output and behaviour
 - junit for integration and end-to-end testing
 
-# methodology
+# Methodology
 Our methodology is for all practical aspects of the generator to be tested through some form of automation testing, to ensure correctness, quality and prevent regression.
 
 It is planned for performance testing to be a part of the test suite.
