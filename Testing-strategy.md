@@ -14,5 +14,5 @@ It is planned for performance testing to be a part of the test suite.
 
 All changes should introduce and/or update automation tests (where possible) to ensure a high level of quality and trust in the product.
 
-TODO: Cucumber examples (and @ignore)
+TODO: Cucumber examples (and @ignore)  
 TODO: JUnit examples (Jupiter req)
