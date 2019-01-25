@@ -3,11 +3,11 @@ This document augments the [CONTRIBUTING.md](https://github.com/ScottLogic/datah
 ## Branching
 Branches should be created with the following format:
 
->   `IssueId-ShortDescription`
+>   `Id-short-description-kebab-case`
 
 Where
 - `Id` is the number of the issue
-- `ShortDescription` is a short description of the feature
+- `short-description-in-kebab-case` is a short description of the feature in [kebab-case](https://en.wikipedia.org/wiki/Letter_case#Special_case_styles) (lowercase and hyphenated)
 
 For example
 
