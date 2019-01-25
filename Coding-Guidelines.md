@@ -19,7 +19,7 @@ All branches should be merged (non fast forward) to the parent branch, then dele
 
 Branches can be rebased by the author if only used by the author. Branches should not be rebased once shared unless all parties are agreed and aware of the rebase event.
 
-Commits should clearly describe the change being applied, ideally one change per commit. See [CONTRIBUTING.md](https://github.com/ScottLogic/datahelix/blob/master/.github/CONTRIBUTING.md) for more guidance.
+Commits should clearly describe the change being applied, ideally one change per commit. See [CONTRIBUTING.md](https://github.com/ScottLogic/datahelix/blob/master/.github/CONTRIBUTING.md#commit-and-pr-messages) for more guidance.
 
 ## Pull requests
 Pull requests should be created once the author is ready for reviews from other contributors.
