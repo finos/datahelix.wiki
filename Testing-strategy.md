@@ -60,9 +60,9 @@ class FixedFieldTests {
 ```
 
 Things to remember:
-* Use the JUnit Jupiter Test annotation
-* Use the AAA standard for test layout
-* If `@Disable`ing tests, include a reason and a issue reference for resolution
+* Use the JUnit Jupiter `@Test` (`org.junit.jupiter.api.Test`) annotation
+* Use the _AAA_ standard for test layout
+* If you `@Disable` tests, include a reason and a issue reference for resolution
 * Ensure test fixtures are in the same (test) package as production code
 * Describe each test appropriately
 * Ensure each test is focused to one aspect, don't test more than one thing at a time
