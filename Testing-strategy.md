@@ -13,7 +13,22 @@ We will use tools that are common place and easy to read and use where possible,
 
 ### Examples
 #### Cucumber (gherkin specs)
-TODO: examples
+
+```
+Background:
+     Given the generation strategy is full
+
+Scenario: Running an 'inSet' request that includes strings with roman alphabet lowercase chars (a-z) only should be successful
+     Given there is a field foo
+       And foo is in set:
+       | "aaa" |
+       | "aab" |
+     Then the following data should be generated:
+       |  foo  |
+       | null  |
+       | "aaa" |
+       | "aab" |
+```
 
 All cucumber scenarios are run automatically for every pull request. To prevent a scenario from running automatically, you can add the `@ignore` tag. You should include a reason for why it has been ignored. Ideally a ticket should be referenced (and created if necessary) for the task of including (removing the `@ignore` tag).
 
