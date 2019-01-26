@@ -7,9 +7,8 @@ Our strategy is to ensure all aspects of the generator are tested through some f
 We will use tools that are common place and easy to read and use where possible, in order to clarify the tests and expectations of the project.
 
 # Tools
-- [JUnit (Jupiter)](https://junit.org/junit5/docs/current/user-guide/) for unit tests. These are run automatically before any change is merged
+- [JUnit (Jupiter)](https://junit.org/junit5/docs/current/user-guide/) for unit and integration tests. These are run automatically before any change is merged
 - [Cucumber](https://cucumber.io) and gherkin specs for BDD style automation testing of the generator output and behaviour
-- [JUnit (Jupiter)](https://junit.org/junit5/docs/current/user-guide/) for integration and end-to-end testing
 
 ### Examples
 #### Cucumber (gherkin specs)
