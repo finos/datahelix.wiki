@@ -71,7 +71,9 @@ Things to remember:
 * Ensure each test is focused to one aspect, don't test more than one thing at a time
 
 # Methodology
-We want to ensure, where possible, all aspects of the generator are tested for quality and correctness. The we have chosen behavioural testing, using cucumber and gherkin specs, for clarity. Theae tests are run for every change. We also use unit testing to ensure that each unit (where applicable) is tested, these are also exercised for every change.
+We want to ensure, where possible, all aspects of the generator are tested for quality and correctness. The we have chosen behavioural testing, using cucumber and gherkin specs, for clarity. This allows for clear and efficient testing of the generator with the real-world in mind.
+
+We also use unit testing to ensure that each unit (where applicable) is tested.
 
 It is planned for performance testing to be a part of the test suite.
 
