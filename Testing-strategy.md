@@ -1,4 +1,4 @@
-# Work in progress
+# DRAFT
 
 Definition of testing tools, Frameworks and methodologies.
 
@@ -32,6 +32,11 @@ Scenario: Running an 'inSet' request that includes strings with roman alphabet l
 
 All cucumber scenarios are run automatically for every pull request. To prevent a scenario from running automatically, you can add the `@ignore` tag. You should include a reason for why it has been ignored. Ideally a ticket should be referenced (and created if necessary) for the task of including (removing the `@ignore` tag).
 
+```
+@ignore #description of why test is ignored, to be investigated/resolved in #123
+Scenario: ...
+```
+
 #### JUnit (Jupiter) 
 ```
 class FixedFieldTests {
@@ -53,6 +58,14 @@ class FixedFieldTests {
     }
 }
 ```
+
+Things to remember:
+* Use the JUnit Jupiter Test annotation
+* Use the AAA standard for test layout
+* If `@Disable`ing tests, include a reason and a issue reference for resolution
+* Ensure test fixtures are in the same (test) package as production code
+* Describe each test appropriately
+* Ensure each test is focused to one aspect, don't test more than one thing at a time
 
 # Methodology
 We want to ensure, where possible, all aspects of the generator are tested for quality and correctness. The we have chosen behavioural testing, using cucumber and gherkin specs, for clarity. Theae tests are run for every change. We also use unit testing to ensure that each unit (where applicable) is tested, these are also exercised for every change.
