@@ -12,13 +12,18 @@ We will use tools that are common place and easy to read and use where possible,
 - [JUnit (Jupiter)](https://junit.org/junit5/docs/current/user-guide/) for integration and end-to-end testing
 
 ### Examples
-TODO: Cucumber examples (and @ignore)  
-TODO: JUnit examples (Jupiter req)
+#### Cucumber (gherkin specs)
+TODO: examples
+
+All cucumber scenarios are run automatically for every pull request. To prevent a scenario from running automatically, you can add the `@ignore` tag. You should include a reason for why it has been ignored. Ideally a ticket should be referenced (and created if necessary) for the task of including (removing the `@ignore` tag).
+
+#### JUnit (Jupiter) 
+TODO: examples (Jupiter req)
 
 # Methodology
 We want to ensure, where possible, all aspects of the generator are tested for quality and correctness. The we have chosen behavioural testing, using cucumber and gherkin specs, for clarity. Theae tests are run for every change. We also use unit testing to ensure that each unit (where applicable) is tested, these are also exercised for every change.
 
 It is planned for performance testing to be a part of the test suite.
 
-## Change/Feature implementation
+### Change/Feature implementation
 All changes should introduce and/or update automation tests (where possible) to ensure a high level of quality and trust in the product.
