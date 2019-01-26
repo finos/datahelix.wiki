@@ -61,7 +61,7 @@ public class FixedFieldTests {
 ```
 
 Things to remember:
-* Use the JUnit Jupiter `@Test` (`org.junit.jupiter.api.Test`) annotation
+* Use the JUnit Jupiter `org.junit.jupiter.api.Test` annotation
 * Use the [_AAA_](https://medium.com/@pjbgf/title-testing-code-ocd-and-the-aaa-pattern-df453975ab80) pattern for test layout, readability is key
 * If you `@Disable` tests, include a reason and a issue reference for resolution
 * Ensure test fixtures are in the same (test) package as production code
