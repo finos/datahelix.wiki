@@ -39,9 +39,9 @@ Scenario: ...
 
 #### JUnit (Jupiter) 
 ```
-class FixedFieldTests {
+public class FixedFieldTests {
     @Test
-    void getFieldSpecForCurrentValue_fieldSpecNullAndCurrentValueNull_returnsFieldSpecWithSetRestrictionsAndNotNullRestrictions() {
+    public void getFieldSpecForCurrentValue_fieldSpecNullAndCurrentValueNull_returnsFieldSpecWithSetRestrictionsAndNotNullRestrictions() {
         FixedField fixedField = new FixedField(
             new Field("Test"),
             Stream.of(new ArrayList<Object>() {{ add(null); }}),
@@ -51,9 +51,10 @@ class FixedFieldTests {
 
         // Stream must be collected to set the current value
         fixedField.getStream().collect(Collectors.toList());
-        FieldSpec fieldSpec = fixedField.getFieldSpecForCurrentValue();
-      Assert.assertNotNull(fieldSpec.getSetRestrictions());
-        Assert.assertNotNull(fieldSpec.getNullRestrictions());
+        FieldSpec fieldSpec = fixedField.getFieldSpecForCurrentValue(); 
+
+        Assert.assertNotNull(fieldSpec.getSetRestrictions()); 
+        Assert.assertNotNull(fieldSpec.getNullRestrictions()); 
         Assert.assertEquals(Nullness.MUST_NOT_BE_NULL, fieldSpec.getNullRestrictions().nullness);
     }
 }
