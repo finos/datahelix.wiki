@@ -33,7 +33,26 @@ Scenario: Running an 'inSet' request that includes strings with roman alphabet l
 All cucumber scenarios are run automatically for every pull request. To prevent a scenario from running automatically, you can add the `@ignore` tag. You should include a reason for why it has been ignored. Ideally a ticket should be referenced (and created if necessary) for the task of including (removing the `@ignore` tag).
 
 #### JUnit (Jupiter) 
-TODO: examples (Jupiter req)
+```
+class FixedFieldTests {
+    @Test
+    void getFieldSpecForCurrentValue_fieldSpecNullAndCurrentValueNull_returnsFieldSpecWithSetRestrictionsAndNotNullRestrictions() {
+        FixedField fixedField = new FixedField(
+            new Field("Test"),
+            Stream.of(new ArrayList<Object>() {{ add(null); }}),
+            FieldSpec.Empty,
+            mock(ReductiveDataGeneratorMonitor.class)
+        );
+
+        // Stream must be collected to set the current value
+        fixedField.getStream().collect(Collectors.toList());
+        FieldSpec fieldSpec = fixedField.getFieldSpecForCurrentValue();
+      Assert.assertNotNull(fieldSpec.getSetRestrictions());
+        Assert.assertNotNull(fieldSpec.getNullRestrictions());
+        Assert.assertEquals(Nullness.MUST_NOT_BE_NULL, fieldSpec.getNullRestrictions().nullness);
+    }
+}
+```
 
 # Methodology
 We want to ensure, where possible, all aspects of the generator are tested for quality and correctness. The we have chosen behavioural testing, using cucumber and gherkin specs, for clarity. Theae tests are run for every change. We also use unit testing to ensure that each unit (where applicable) is tested, these are also exercised for every change.
