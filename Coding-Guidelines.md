@@ -92,6 +92,8 @@ In addition the following labels will be used to clarify the importance or statu
 | medium-priority | During backlog review it was decided this issue should be addressed soon |
 | low-priority | During backlog review it was decided this issue should be addressed when time allows |
 | requires-triage | During backlog review it was difficult to understand or prioritise the issue and further information is required, i.e. proving the issue is still relevant |
+| has-acceptance-criteria | This issue has a clear explanation of its acceptance criteria |
+| requires-acceptance-criteria | This issue requires acceptance criteria, it should be added before changes are made |
 
 Issues can have the medium-priority label and one other priority label to provide a greater detail on the importance of the issue (i.e. medium-priority & low-priority implies that its more important than a low-priority ticket).
 
