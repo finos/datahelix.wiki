@@ -36,4 +36,4 @@ Next we will configure InjelliJ to build the executable jar file:
 1. enter `assembly:single` into the command line
 1. Click `OK`
 1. from the Run menu, select Run 'generator [assembly:single]'
-the jar file will be generated in the `_&lt;repo path&gt;_\generator\target` directory with the suffix `-jar-with-dependencies.jar`
+the jar file will be generated in the `<repo path>\generator\target` directory with the suffix `-jar-with-dependencies.jar`
