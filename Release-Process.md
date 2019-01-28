@@ -32,7 +32,7 @@ IntelliJ is now configured, to build the artifacts:
 Next we will configure InjelliJ to build the executable jar file:
 1. click `Run` | `Edit Configurations...`
 1. Click `+`, choose `Maven`
-1. Select `C:\Users\aaspellc\src\datahelix\generator` for the working directory
+1. Select `<repo path>\generator` for the working directory
 1. enter `assembly:single` into the command line
 1. Click `OK`
 1. from the Run menu, select Run 'generator [assembly:single]'
