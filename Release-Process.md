@@ -43,6 +43,7 @@ Once the artifacts have been generated, we will configure InjelliJ to build the 
 
 Building via Maven
 
+### Installing Maven
 For Windows (without the Unix subsystem)
 1. Download maven from [Maven downloads page](https://maven.apache.org/download.cgi)
 1. Extract downloaded ZIP to a directory
@@ -50,3 +51,10 @@ For Windows (without the Unix subsystem)
 1. Ensure `JAVA_HOME` environment variable is set
 1. Close and reopen command prompt (or restart Windows)
 1. run `mvn --version` to prove maven is configured properly
+
+### Building package with Maven
+1. CD to <repository-root>
+1. `mvn install` (will build and test both schemas and generator projects)
+1. `mvn assembly:single -pl :generator` (adapts generator package into executable package with all required dependencies)
+1. Generator release package can be found in `<repository-root>\generator\target\generator.jar`
+1. Schemas package can be found in `<repository-root>\schemas\target\schemas-1.0-SNAPSHOT.jar`
