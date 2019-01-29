@@ -37,3 +37,16 @@ Once the artifacts have been generated, we will configure InjelliJ to build the 
 1. Click `OK`
 1. From the Run menu, select `Run` | `generator [assembly:single]`.
 1. The jar file will be generated in `<repo path>\generator\target\generator.jar`
+
+
+----
+
+Building via Maven
+
+For Windows (without the Unix subsystem)
+1. Download maven from [Maven downloads page](https://maven.apache.org/download.cgi)
+1. Extract downloaded ZIP to a directory
+1. Updated `PATH` environment variable to include `<extracted-path>\bin` (e.g. C:\Program Files\apache-maven-3.6.0\bin)
+1. Ensure `JAVA_HOME` environment variable is set
+1. Close and reopen command prompt (or restart Windows)
+1. run `mvn --version` to prove maven is configured properly
