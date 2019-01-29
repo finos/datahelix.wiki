@@ -54,6 +54,7 @@ A good example is:
 > - [ ] Scenario YY
 
 * The original contributor should request relevant other contributors for review
+* The pull request should NOT be assigned to anyone
 * The pull request must be approved by at least one other contributor AND successfully build and pass ALL tests before it can be merged
 * The original contributor should address any review comments and re-request a review if further changes are made
 * The original contributor is responsible for handling any merge conflicts
