@@ -29,7 +29,7 @@ IntelliJ is now configured, to build the artifacts:
 1. Click `All Artifacts` | `Build`
 1. You'll find the files here: _&lt;repo path&gt;_\classes\artifacts\schemas and _&lt;repo path&gt;_\classes\artifacts\generator
 
-Oncew the artifacts have been generated, we will configure InjelliJ to build the executable jar file:
+Once the artifacts have been generated, we will configure InjelliJ to build the executable jar file:
 1. click `Run` | `Edit Configurations...`
 1. Click `+`, choose `Maven`
 1. Select `<repo path>\generator` for the working directory
