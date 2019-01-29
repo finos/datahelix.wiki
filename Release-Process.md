@@ -35,5 +35,5 @@ Once the artifacts have been generated, we will configure InjelliJ to build the 
 1. Select `<repo path>\generator` for the working directory
 1. enter `assembly:single` into the command line
 1. Click `OK`
-1. from the Run menu, select `Run` | 'generator [assembly:single]'
-the jar file will be generated in the `<repo path>\generator\target` directory with the name `generator.jar`
+1. from the Run menu, select `Run` | `generator [assembly:single]`.
+the jar file will be generated in `<repo path>\generator\target\generator.jar`
