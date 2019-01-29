@@ -29,11 +29,11 @@ IntelliJ is now configured, to build the artifacts:
 1. Click `All Artifacts` | `Build`
 1. You'll find the files here: _&lt;repo path&gt;_\classes\artifacts\schemas and _&lt;repo path&gt;_\classes\artifacts\generator
 
-Next we will configure InjelliJ to build the executable jar file:
+Oncew the artifacts have been generated, we will configure InjelliJ to build the executable jar file:
 1. click `Run` | `Edit Configurations...`
 1. Click `+`, choose `Maven`
 1. Select `<repo path>\generator` for the working directory
 1. enter `assembly:single` into the command line
 1. Click `OK`
 1. from the Run menu, select `Run` | 'generator [assembly:single]'
-the jar file will be generated in the `<repo path>\generator\target` directory with the suffix `-jar-with-dependencies.jar`
+the jar file will be generated in the `<repo path>\generator\target` directory with the name `generator-<VERSION>-jar-with-dependencies.jar`
