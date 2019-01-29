@@ -108,3 +108,4 @@ All contributors have the following responsibilities when making any change:
    * By ensuring code changes are focused on the problem/issue at hand, and making focused and detailed tickets
    * By following the practices set out in [CONTRIBUTING.md](https://github.com/ScottLogic/datahelix/blob/master/.github/CONTRIBUTING.md)
    * By being consistent across the tool in the way things are done
+   * Ensuring that design decisions are adhered to, including those mentioned in the [FAQs](https://github.com/ScottLogic/datahelix/blob/master/docs/FrequentlyAskedQuestions.md) regarding workarounds
