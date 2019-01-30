@@ -59,6 +59,5 @@ Building via Maven
 1. `mvn install` (will build and test both schemas and generator projects)
 1. `mvn assembly:single -pl :generator` (adapts generator package into executable package with all required dependencies)
 1. Generator release package can be found in `<repository-root>\generator\target\generator.jar`
-1. Schemas package can be found in `<repository-root>\schemas\target\schemas-1.0-SNAPSHOT.jar`
-1. Rename schemas JAR file to `schemas.jar`
+1. Schemas package can be found in `<repository-root>\schemas\target\schemas.jar`
 1. Draft a new release in GitHub (see instructions at top of this page)
