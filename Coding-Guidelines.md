@@ -48,14 +48,16 @@ A good example is:
 > Resolves #123
 > Relates to #456
 > 
-> #### Quality review
+> #### Quality / Acceptance criteria review
 > - [x] Scenario XX, tests created
-> - [x] Scenario YY, tested manually
-> - [ ] Scenario YY
+> - [x] Scenario YY, tests updated
+> - [ ] Scenario ZZ, tested manually
 
 * The original contributor should request relevant other contributors for review
 * The pull request should NOT be assigned to anyone
 * The pull request must be approved by at least one other contributor AND successfully build and pass ALL tests before it can be merged
+* The pull request should contain detail of which acceptance criteria has been met, and why others (if any) haven't been met
+* Reviewers must review the acceptance criteria on the original ticket
 * The original contributor should address any review comments and re-request a review if further changes are made
 * The original contributor is responsible for handling any merge conflicts
 * The original contributor is responsible for merging the pull request, deleting the branch and ensuring the issue is closed
