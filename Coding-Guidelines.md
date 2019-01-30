@@ -29,7 +29,7 @@ Issues should be created with:
 * Code compiles and all automation tests pass
 * Issue meets all the recorded acceptance criteria
 * Issue has had (unit/integration/cucumber) tests created and/or updated to cover the expected outcome of the changes
-* Change/s for the issue have been reviewed by at least one developer and one tester
+* Change/s for the issue have been reviewed by at least one developer or tester
 * Any documentation (wiki or repository files) has been updated and/or created regarding the changes as appropriate
 * Issues have been raised for additional work/changes, if any is required
 
