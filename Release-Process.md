@@ -27,16 +27,16 @@ This presumes there are no artifacts setup already,
 IntelliJ is now configured, to build the artifacts:
 1. Click `Build` | `Build Artifacts...`
 1. Click `All Artifacts` | `Build`
-1. You'll find the files here: _&lt;repo path&gt;_\classes\artifacts\schemas and _&lt;repo path&gt;_\classes\artifacts\generator
+1. You'll find the files here: _&lt;repository-root&gt;_\classes\artifacts\schemas and _&lt;repository-root&gt;_\classes\artifacts\generator
 
 Once the artifacts have been generated, we will configure InjelliJ to build the executable jar file:
 1. click `Run` | `Edit Configurations...`
 1. Click `+`, choose `Maven`
-1. Select `<repo path>\generator` for the working directory
+1. Select `<repository-root>\generator` for the working directory
 1. Enter `assembly:single` into the command line
 1. Click `OK`
 1. From the Run menu, select `Run` | `generator [assembly:single]`.
-1. The jar file will be generated in `<repo path>\generator\target\generator.jar`
+1. The jar file will be generated in `<repository-root>\generator\target\generator.jar`
 
 
 ----
@@ -53,7 +53,7 @@ For Windows (without the Unix subsystem)
 1. run `mvn --version` to prove maven is configured properly
 
 ### Building package with Maven
-1. CD to <repository-root>
+1. CD to `<repository-root>`
 1. `mvn install` (will build and test both schemas and generator projects)
 1. `mvn assembly:single -pl :generator` (adapts generator package into executable package with all required dependencies)
 1. Generator release package can be found in `<repository-root>\generator\target\generator.jar`
