@@ -6,6 +6,8 @@ Issues should be created with:
 - Acceptance criteria (at most 5)
 - Links to other related issues, including blockers
 - Labels to identify whether it is _blocked_ or _for-discussion_
+- Inputs/files required to reproduce the issue if it is a bug
+  - These should be included in-line when shorter than 100 lines, linked to an attachment otherwise 
 
 ### Example of a good issue
 > ### Description of Problem:
