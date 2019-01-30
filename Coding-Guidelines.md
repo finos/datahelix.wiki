@@ -20,7 +20,7 @@ Issues should be created with:
 > - [ ] Criteria ZZ
 
 ### Definition of ready
-* Issue will have a clear objective
+* Issue will have a defined and limited scope and a clear objective
 * Issue will have acceptance criteria
 * Issue will not be blocked by any other issues
 * Issue is understood, accepted and prioritised by lead developer, at least one (other) developer and at least one tester
