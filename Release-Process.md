@@ -43,14 +43,16 @@ Once the artifacts have been generated, we will configure InjelliJ to build the 
 
 Building via Maven
 
-### Installing Maven
-For Windows (without the Unix subsystem)
+### Installing Maven on Windows (without the Unix subsystem)
 1. Download maven from [Maven downloads page](https://maven.apache.org/download.cgi)
 1. Extract downloaded ZIP to a directory
 1. Updated `PATH` environment variable to include `<extracted-path>\bin` (e.g. C:\Program Files\apache-maven-3.6.0\bin)
 1. Ensure `JAVA_HOME` environment variable is set
 1. Close and reopen command prompt (or restart Windows)
 1. run `mvn --version` to prove maven is configured properly
+
+### Installing Maven on a debian linux (including Windows Subsystem for Linux)
+1. run the command `sudo apt install maven`
 
 ### Building package with Maven
 1. CD to `<repository-root>`
