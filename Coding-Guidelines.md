@@ -68,8 +68,10 @@ Tickets should follow the following process:
 1. Issue created with as much detail as possible - see [[Submitting Bugs and Suggestions]]
 1. Issue reviewed as part of the backlog review, a priority (or other category) will be assigned - see below
    * If required further investigation (requires-triage) or discussion (for-discussion) will be undertaken
+   * Issues will be added to the "Not ready" column if added to the kanban board, pending review of readiness
 1. Issue brought into kanban backlog - see https://github.com/ScottLogic/datahelix/projects
 1. Issue is picked-up by a contributor and resolved, tests are added/updated, etc. pull-request is created
+   * Issue is moved to the "Review" column when a pull request is raised that will complete the task
 1. Pull request is reviewed, tested and quality reviewed, if accepted pull-request is merged, branch deleted and issue is closed. See pull request details above.
 
 New issues may be created to address out-of-scope changes identified during the processing of the original issue, these should follow the above guidelines.
@@ -111,3 +113,18 @@ All contributors have the following responsibilities when making any change:
    * By following the practices set out in [CONTRIBUTING.md](https://github.com/ScottLogic/datahelix/blob/master/.github/CONTRIBUTING.md)
    * By being consistent across the tool in the way things are done
    * Ensuring that design decisions are adhered to, including those mentioned in the [FAQs](https://github.com/ScottLogic/datahelix/blob/master/docs/FrequentlyAskedQuestions.md) regarding workarounds
+
+## Issue stages
+### Definition of ready
+* Issue will have a clear objective
+* Issue will have acceptance criteria
+* Issue will not be blocked by any other issues
+* Issue is understood, accepted and prioritised by lead developer, at least one (other) developer and at least one tester
+
+### Definition of done
+* Code compiles and all automation tests pass
+* Issue meets all the recorded acceptance criteria
+* Issue has had (unit/integration/cucumber) tests created and/or updated to cover the expected outcome of the changes
+* Change/s for the issue have been reviewed by at least one developer and one tester
+* Any documentation (wiki or repository files) has been updated and/or created regarding the changes as appropriate
+* Issues have been raised for additional work/changes, if any is required
