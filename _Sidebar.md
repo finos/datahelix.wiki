@@ -13,5 +13,5 @@
 * [[How to Contribute]]
 * [[Submitting Bugs and Suggestions]]
 * [[Feedback Channels]]
-* [[Coding Guidelines]]
+* [[Contributing Guidelines]]
 * [[Contributor License Agreement]]
