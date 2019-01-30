@@ -1,5 +1,38 @@
 This document augments the [CONTRIBUTING.md](https://github.com/ScottLogic/datahelix/blob/master/.github/CONTRIBUTING.md) document in the repository.
 
+## Issues
+Issues should be created with:
+- A clear objective
+- Acceptance criteria (at most 5)
+- Links to other related issues, including blockers
+- Labels to identify whether it is _blocked_ or _for-discussion_
+
+### Example of a good issue
+> ### Description of Problem:
+> Description of requirement (the what and why)
+> 
+> ### Potential Solutions:
+> Description of potential solutions (the how)
+> 
+> ### Acceptance Criteria:
+> - [ ] Criteria XX
+> - [ ] Criteria YY
+> - [ ] Criteria ZZ
+
+### Definition of ready
+* Issue will have a clear objective
+* Issue will have acceptance criteria
+* Issue will not be blocked by any other issues
+* Issue is understood, accepted and prioritised by lead developer, at least one (other) developer and at least one tester
+
+### Definition of done
+* Code compiles and all automation tests pass
+* Issue meets all the recorded acceptance criteria
+* Issue has had (unit/integration/cucumber) tests created and/or updated to cover the expected outcome of the changes
+* Change/s for the issue have been reviewed by at least one developer and one tester
+* Any documentation (wiki or repository files) has been updated and/or created regarding the changes as appropriate
+* Issues have been raised for additional work/changes, if any is required
+
 ## Branching
 Branches should be created with the following format:
 
@@ -113,18 +146,3 @@ All contributors have the following responsibilities when making any change:
    * By following the practices set out in [CONTRIBUTING.md](https://github.com/ScottLogic/datahelix/blob/master/.github/CONTRIBUTING.md)
    * By being consistent across the tool in the way things are done
    * Ensuring that design decisions are adhered to, including those mentioned in the [FAQs](https://github.com/ScottLogic/datahelix/blob/master/docs/FrequentlyAskedQuestions.md) regarding workarounds
-
-## Issue stages
-### Definition of ready
-* Issue will have a clear objective
-* Issue will have acceptance criteria
-* Issue will not be blocked by any other issues
-* Issue is understood, accepted and prioritised by lead developer, at least one (other) developer and at least one tester
-
-### Definition of done
-* Code compiles and all automation tests pass
-* Issue meets all the recorded acceptance criteria
-* Issue has had (unit/integration/cucumber) tests created and/or updated to cover the expected outcome of the changes
-* Change/s for the issue have been reviewed by at least one developer and one tester
-* Any documentation (wiki or repository files) has been updated and/or created regarding the changes as appropriate
-* Issues have been raised for additional work/changes, if any is required
