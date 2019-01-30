@@ -89,7 +89,7 @@ A good example is:
 * The original contributor should request relevant other contributors for review
 * The pull request should NOT be assigned to anyone
 * The pull request must be approved by at least one other contributor AND successfully build and pass ALL tests before it can be merged
-* The pull request should contain detail of which acceptance criteria has been met, and why others (if any) haven't been met
+* The pull request should detail which acceptance criteria haven't been met and why (e.g. coming in a later pull-request, or tested manually, etc.)
 * Reviewers must review the acceptance criteria on the original ticket
 * The original contributor should address any review comments and re-request a review if further changes are made
 * The original contributor is responsible for handling any merge conflicts
