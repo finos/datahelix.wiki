@@ -40,6 +40,7 @@ The framework supports setting configuration settings for the generator, definin
 All constraint types are supported in cucumber but are converted to english language editions, therefore `equalTo` is expressed as `equal to`.
 
 When specifying the value/s for a field, ensure to format the value as in the table below:
+
 | data type | example |
 | ---- | ---- |
 | string | "my value" |
