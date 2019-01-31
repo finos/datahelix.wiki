@@ -52,7 +52,7 @@ All operators are supported in cucumber but are converted to _english language_ 
 
 See [Epistemic Constraints](https://github.com/ScottLogic/datahelix/blob/master/docs/EpistemicConstraints.md), [Grammatical Constraints](https://github.com/ScottLogic/datahelix/blob/master/docs/GrammaticalConstraints.md) and [Presentational Constraints](https://github.com/ScottLogic/datahelix/blob/master/docs/PresentationalConstraints.md) documents for details of the constraints.
 
-#### Operators
+#### Operands
 When specifying the operator/s for a field, ensure to format the value as in the table below:
 
 | data type | example |
