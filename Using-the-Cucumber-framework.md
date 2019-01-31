@@ -56,7 +56,8 @@ temporal values must be expressed as above (i.e. `yyyy-MM-ddTHH:mm:ss.fff`)
 | foo | 
 | 1 | 
 | 2 | 
-| 3 |```
+| 3 |
+```
 * `not(after 01/02/2003)` &rarr; `Given foo is anything but after 2003-02-01T00:00:00.00`
 
 ### Describing the outcome
