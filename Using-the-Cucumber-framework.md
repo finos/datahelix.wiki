@@ -1,7 +1,7 @@
 The cucumber framework has been developed to facilitate the production of behavioural driven development and testing.
 The framework uses [gherkin specs](https://docs.cucumber.io/gherkin/) which allow for 'english language' tests to be executed using the [cucumber](https://docs.cucumber.io/) framework.
 
-This feature of the generator supports the [[Test strategy]]
+This feature of the generator supports the [[Testing strategy]]
 
 ### Example
 ```
