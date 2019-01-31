@@ -6,7 +6,7 @@ Our strategy is to ensure all aspects of the generator are tested through some f
 
 We will use tools that are common place and easy to read and use where possible, in order to clarify the tests and expectations of the project.
 
-#Scope
+# Scope
 In addition to unit testing and integration testing for all components ad developed the following will be considered in scope for cucumber based, automated, behavioural tests:
 - Validation of the combination of constraints to generate data.
 - Validation of the combination strategies (Full / Pinning) to generate data.
