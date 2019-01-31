@@ -33,11 +33,14 @@ The framework supports setting configuration settings for the generator, definin
 * _the following fields exist:_, adds a set of fields to the profile (is followed by a single column set of strings, each represents a field name)
 * _`{field}` is null_, adds a null constraint to the profile for the field `field`
 * _`{field}` is anything but null_, adds a not(is null) constraint to the profile for field `field`
-* _`{field}` is `{operator}` `{value}`_, adds an `operator` constraint to the field `field` with the data `value`, see constraints below
-* _`{field}` is anything but `{operator}` `{value}`_, adds a negated `operator` constraint to the field `field` with the data `value`, see constraints below
+* _`{field}` is `{operator}` `{value}`_, adds an `operator` constraint to the field `field` with the data `value`, see **constraints** section below
+* _`{field}` is anything but `{operator}` `{value}`_, adds a negated `operator` constraint to the field `field` with the data `value`, see **constraints** section below
+* _there is a constraint:_, adds the given JSON block as a constraint as if it was read from the profile
 
 #### Constraints
-All constraint types are supported in cucumber but are converted to english language editions, therefore `equalTo` is expressed as `equal to`.
+All constraint types are supported in cucumber but are converted to _english language_ variants; e.g. `equalTo` is expressed as `equal to`.
+
+See [EpistemicConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/EpistemicConstraints.md), [GrammaticalConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/GrammaticalConstraints.md) and [PresentationalConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/PresentationalConstraints.md) for details of the constraints.
 
 When specifying the value/s for a field, ensure to format the value as in the table below:
 
@@ -62,6 +65,18 @@ Given foo is in set:
 | 3 |
 ```
 * `not(after 01/02/2003)` &rarr; `Given foo is anything but after 2003-02-01T00:00:00.00`
+
+In addition the following shows how the _there is a constraint_ step can be used:
+```
+And there is a constraint:
+       """
+         {
+         "if": { "field": "foo", "is": "equalTo", "value": "dddd" },
+         "then": { "field": "bar", "is": "equalTo", "value": "4444" },
+         "else": { "field": "bar", "is": "shorterThan", "value": 1 }
+         }
+       """
+```
 
 ### Describing the outcome
 * _the profile is invalid_, executes the generator and asserts that any of the following exceptions were thrown: `InvalidProfileException`, `JsonParseException`, `IllegalArgumentException`, `ClassCastException`. I.e. something went wrong when trying to read or parse the profile
