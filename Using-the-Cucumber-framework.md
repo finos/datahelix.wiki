@@ -1,0 +1,66 @@
+The cucumber framework has been developed to facilitate the production of behavioural driven development and testing.
+The framework uses [gherkin specs](https://docs.cucumber.io/gherkin/) which allow for 'english language' tests to be executed using the [cucumber](https://docs.cucumber.io/) framework.
+
+### Example
+```
+Feature: the name of my feature
+
+Background:
+  Given the generation strategy is interesting
+  And there is a field foo
+
+  Scenario: Running the generator should emit the correct data
+   Given foo is equal to 8
+   Then the following data should be generated:
+     | foo  |
+     | 8    |
+     | null |
+```
+
+We wont go into details on [gherkin specs](https://docs.cucumber.io/gherkin/) in this document, please use the gherkin documentation understand the syntax.
+
+The framework supports setting configuration settings for the generator, defining the profile and describing the expected outcome. All of these are described below, all variable elements (e.g. `{generationStrategy}` are case insensitive), all fields and values **are case sensitive**.
+
+### Configuration options
+* _the generation strategy is `{generationStrategy}`_ see [generation strategies] - default: `full`
+* _the combination strategy is `{combinationStrategy}`_ see [combination strategies] - default: `pinning`
+* _the walker type is `{walkerType}`_ see [walker types] - default: `cartesian_product`
+* _the data requested is `{generationMode}`_, either `violating` or `validating` - default: `validating`
+* _the generator can generate at most `{int}` rows_, ensures that the generator will only emit `int` rows, default: `10000000` (10 million)
+
+### Defining the profile
+* _there is a field `{field}`_, adds a field called `field` to the profile
+* _the following fields exist:_, adds a set of fields to the profile (is followed by a single column set of strings, each represents a field name)
+* _`{field}` is null_, adds a null constraint to the profile for the field `field`
+* _`{field}` is anything but null_, adds a not(is null) constraint to the profile for field `field`
+* _`{field}` is `{operator}` `{value}`_, adds an `operator` constraint to the field `field` with the data `value`, see constraints below
+* _`{field}` is anything but `{operator}` `{value}`_, adds a negated `operator` constraint to the field `field` with the data `value`, see constraints below
+
+#### Constraints
+All constraint types are supported in cucumber but are converted to english language editions, therefore `equalTo` is expressed as `equal to`.
+
+When specifying the value/s for a field, ensure to format the value as in the table below:
+| data type | example |
+| ---- | ---- |
+| string | "my value" |
+| number | `1.234` |
+| temporal | `2001-02-03T04:05:06.000` | 
+| null | `null` |
+temporal values must be expressed as above (i.e. `yyyy-MM-ddTHH:mm:ss.fff`)
+
+#### Examples
+* `ofType` &rarr; `Given foo is of type "string"`
+* `equalTo` &arr; `Given foo is equal to 5`
+* `inSet` &arr; `Given foo is in set: | foo | 1 | 2 | 3 |`
+* `not(after 01/02/2003)` &arr; `Given foo is anything but after 2003-02-01T00:00:00.00`
+
+### Describing the outcome
+* _the profile is invalid_, executes the generator and asserts that any of the following exceptions were thrown: `InvalidProfileException`, `JsonParseException`, `IllegalArgumentException`, `ClassCastException`. I.e. something went wrong when trying to read or parse the profile
+* _the profile is invalid because "`{reason}`"_, executes the generator and asserts that an `InvalidProfileException` was thrown with the message `{reason}`.
+* _i am presented with an error message_, executes the generator and asserts that a exception was thrown, doesn't discriminate over the type of exception
+* _no data is created_, executes the generator and asserts that no data was emitted
+* _the following data should be generated:_, executes the generator and asserts that no exceptions were thrown and the given data appears in the generated data, no additional data is permitted.
+* _the following data should be generated in order:_, executes the generator and asserts that no exceptions were thrown and the given data appears **in the same order** in the generated data, no additional data is permitted.
+* _the following data should be included in what is generated:_, executes the generator and asserts that no exceptions were thrown and the given data is present in the generated data (regardless of order)
+* _the following data should not be included in what is generated:_, executes the generator and asserts that no exceptions were thrown and the given data is **not** present in the generated data (regardless of order)
+* _some data should be generated_, executes the generator and asserts that at least one row of data was emitted
