@@ -52,7 +52,11 @@ temporal values must be expressed as above (i.e. `yyyy-MM-ddTHH:mm:ss.fff`)
 #### Examples
 * `ofType` &rarr; `Given foo is of type "string"`
 * `equalTo` &arr; `Given foo is equal to 5`
-* `inSet` &arr; `Given foo is in set: | foo | 1 | 2 | 3 |`
+* `inSet` &arr; `Given foo is in set: 
+| foo | 
+| 1 | 
+| 2 | 
+| 3 |`
 * `not(after 01/02/2003)` &arr; `Given foo is anything but after 2003-02-01T00:00:00.00`
 
 ### Describing the outcome
