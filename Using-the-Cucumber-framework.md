@@ -31,21 +31,29 @@ The framework supports setting configuration settings for the generator, definin
 * _the generator can generate at most `{int}` rows_, ensures that the generator will only emit `int` rows, default: `10000000` (10 million)
 
 ### Defining the profile
+It is important to remember that constraints are built up of 3 components: a field, an operator and most commonly an operand. In the following example the operator is 'greaterThan' and the operand is 5.
+
+```
+foo is greaterThan 5
+```
+
+Operators are converted to English language equivalents for use in cucumber, so 'greaterThan' is expressed as 'greater than'.
+
 * _there is a field `{field}`_, adds a field called `field` to the profile
 * _the following fields exist:_, adds a set of fields to the profile (is followed by a single column set of strings, each represents a field name)
 * _`{field}` is null_, adds a null constraint to the profile for the field `field`
 * _`{field}` is anything but null_, adds a not(is null) constraint to the profile for field `field`
-* _`{field}` is `{constraint}` `{value}`_, adds an `operator` constraint to the field `field` with the data `value`, see **constraints** and **values** sections below
-* _`{field}` is anything but `{constraint}` `{value}`_, adds a negated `constraint` constraint to the field `field` with the data `value`, see **constraints** and **values** sections below
+* _`{field}` is `{operator}` `{operand}`_, adds an `operator` constraint to the field `field` with the data `value`, see **operators** and **operands** sections below
+* _`{field}` is anything but `{operator}` `{operand}`_, adds a negated `constraint` constraint to the field `field` with the data `value`, see **operators** and **operands** sections below
 * _there is a constraint:_, adds the given JSON block as a constraint as if it was read from the profile
 
-#### Constraints
-All constraint types are supported in cucumber but are converted to _english language_ variants; e.g. `equalTo` is expressed as `equal to`.
+#### Operators
+All operators are supported in cucumber but are converted to _english language_ variants; e.g. `equalTo` is expressed as `equal to`.
 
-See [EpistemicConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/EpistemicConstraints.md), [GrammaticalConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/GrammaticalConstraints.md) and [PresentationalConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/PresentationalConstraints.md) documents for details of the constraints.
+See [Epistemic Constraints](https://github.com/ScottLogic/datahelix/blob/master/docs/EpistemicConstraints.md), [Grammatical Constraints](https://github.com/ScottLogic/datahelix/blob/master/docs/GrammaticalConstraints.md) and [Presentational Constraints](https://github.com/ScottLogic/datahelix/blob/master/docs/PresentationalConstraints.md) documents for details of the constraints.
 
-#### Values
-When specifying the value/s for a field, ensure to format the value as in the table below:
+#### Operators
+When specifying the operator/s for a field, ensure to format the value as in the table below:
 
 | data type | example |
 | ---- | ---- |
