@@ -52,7 +52,8 @@ temporal values must be expressed as above (i.e. `yyyy-MM-ddTHH:mm:ss.fff`)
 #### Examples
 * `ofType` &rarr; `Given foo is of type "string"`
 * `equalTo` &rarr; `Given foo is equal to 5`
-* `inSet` &rarr; ```Given foo is in set: 
+* `inSet` &rarr; ```
+Given foo is in set: 
 | foo | 
 | 1 | 
 | 2 | 
