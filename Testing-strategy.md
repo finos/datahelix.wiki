@@ -31,7 +31,7 @@ Scenario: Running an 'inSet' request that includes strings with roman alphabet l
        | "aab" |
 ```
 
-All cucumber scenarios are run automatically for every pull request. To prevent a scenario from running automatically, you can add the `@ignore` tag. You should include a reason for why it has been ignored. Ideally a ticket should be referenced (and created if necessary) for the task of including (removing the `@ignore` tag).
+All cucumber scenarios are run automatically for every pull request. To prevent a scenario from running automatically, you can add the `@ignore` tag. You should include a reason for why it has been ignored. Ideally an issue ticket should be referenced (and created if necessary) for the task of including (removing the `@ignore` tag).
 
 ```
 @ignore #description of why test is ignored, to be investigated/resolved in #123
