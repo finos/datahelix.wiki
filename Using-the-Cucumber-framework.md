@@ -17,6 +17,8 @@ Background:
      | null |
 ```
 
+More examples can be seen in the [generator cucumber features](https://github.com/ScottLogic/datahelix/tree/master/generator/src/test/java/com/scottlogic/deg/generator/cucumber)
+
 We wont go into details on [gherkin specs](https://docs.cucumber.io/gherkin/) in this document, please use the gherkin documentation understand the syntax.
 
 The framework supports setting configuration settings for the generator, defining the profile and describing the expected outcome. All of these are described below, all variable elements (e.g. `{generationStrategy}` are case insensitive), all fields and values **are case sensitive**.
@@ -40,7 +42,7 @@ The framework supports setting configuration settings for the generator, definin
 #### Constraints
 All constraint types are supported in cucumber but are converted to _english language_ variants; e.g. `equalTo` is expressed as `equal to`.
 
-See [EpistemicConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/EpistemicConstraints.md), [GrammaticalConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/GrammaticalConstraints.md) and [PresentationalConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/PresentationalConstraints.md) for details of the constraints.
+See [EpistemicConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/EpistemicConstraints.md), [GrammaticalConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/GrammaticalConstraints.md) and [PresentationalConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/PresentationalConstraints.md) documents for details of the constraints.
 
 #### Values
 When specifying the value/s for a field, ensure to format the value as in the table below:
