@@ -33,8 +33,8 @@ The framework supports setting configuration settings for the generator, definin
 * _the following fields exist:_, adds a set of fields to the profile (is followed by a single column set of strings, each represents a field name)
 * _`{field}` is null_, adds a null constraint to the profile for the field `field`
 * _`{field}` is anything but null_, adds a not(is null) constraint to the profile for field `field`
-* _`{field}` is `{operator}` `{value}`_, adds an `operator` constraint to the field `field` with the data `value`, see **constraints** section below
-* _`{field}` is anything but `{operator}` `{value}`_, adds a negated `operator` constraint to the field `field` with the data `value`, see **constraints** section below
+* _`{field}` is `{operator}` `{value}`_, adds an `operator` constraint to the field `field` with the data `value`, see **constraints** and **values** sections below
+* _`{field}` is anything but `{operator}` `{value}`_, adds a negated `operator` constraint to the field `field` with the data `value`, see **constraints** and **values** sections below
 * _there is a constraint:_, adds the given JSON block as a constraint as if it was read from the profile
 
 #### Constraints
@@ -42,6 +42,7 @@ All constraint types are supported in cucumber but are converted to _english lan
 
 See [EpistemicConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/EpistemicConstraints.md), [GrammaticalConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/GrammaticalConstraints.md) and [PresentationalConstraints](https://github.com/ScottLogic/datahelix/blob/master/docs/PresentationalConstraints.md) for details of the constraints.
 
+#### Values
 When specifying the value/s for a field, ensure to format the value as in the table below:
 
 | data type | example |
