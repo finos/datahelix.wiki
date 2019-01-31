@@ -21,6 +21,8 @@ The following meetings will occur as defined:
 | **Retrospective** | Review the sprint/kanban-period, what went well, what could be improved, what was and wasn't achieved. Were the goals of the sprint/milestone met | 1-2 hours | last day of the sprint/kanban-period | Developers, Testers |
 | **Backlog grooming** | Review the tickets in the backlog, assign a priority, review complexity, ensure correctness, assign milestone/s. Break ticket down if too complex/broad | 2 hours max | monthly | Developers, Testers, [optional: Stakeholders] |
 
+See [[Contributing guidelines]] for additional information about the process of working on tickets.
+
 ### Daily stand-ups
 This is where the tickets on the board will be reviewed (normally by walking the In progress and Blocked on the board):
 * Progress of each task (identifying any blockers)
