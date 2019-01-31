@@ -47,6 +47,7 @@ When specifying the value/s for a field, ensure to format the value as in the ta
 | number | `1.234` |
 | temporal | `2001-02-03T04:05:06.000` | 
 | null | `null` |
+
 temporal values must be expressed as above (i.e. `yyyy-MM-ddTHH:mm:ss.fff`)
 
 #### Examples
