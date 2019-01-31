@@ -6,6 +6,13 @@ Our strategy is to ensure all aspects of the generator are tested through some f
 
 We will use tools that are common place and easy to read and use where possible, in order to clarify the tests and expectations of the project.
 
+#Scope
+In addition to unit testing and integration testing for all components ad developed the following will be considered in scope for cucumber based, automated, behavioural tests:
+- Validation of the combination of constraints to generate data.
+- Validation of the combination strategies (Full / Pinning) to generate data.
+- Validation of the violation of profiles for combination of constraints.
+- Validation of interesting data generation mode (validating / violating) to generate data.
+
 # Tools
 - [JUnit (Jupiter)](https://junit.org/junit5/docs/current/user-guide/) for unit and integration tests.
 - [Cucumber](https://cucumber.io) and gherkin specs for BDD style automation testing of the generator output and behaviour.
