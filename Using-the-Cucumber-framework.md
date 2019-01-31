@@ -36,7 +36,7 @@ The framework supports setting configuration settings for the generator, definin
 * _`{field}` is null_, adds a null constraint to the profile for the field `field`
 * _`{field}` is anything but null_, adds a not(is null) constraint to the profile for field `field`
 * _`{field}` is `{constraint}` `{value}`_, adds an `operator` constraint to the field `field` with the data `value`, see **constraints** and **values** sections below
-* _`{field}` is anything but `{constraint}` `{value}`_, adds a negated `operator` constraint to the field `field` with the data `value`, see **constraints** and **values** sections below
+* _`{field}` is anything but `{constraint}` `{value}`_, adds a negated `constraint` constraint to the field `field` with the data `value`, see **constraints** and **values** sections below
 * _there is a constraint:_, adds the given JSON block as a constraint as if it was read from the profile
 
 #### Constraints
