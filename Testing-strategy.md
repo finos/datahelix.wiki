@@ -15,7 +15,7 @@ In addition to unit testing and integration testing for all components ad develo
 
 # Tools
 - [JUnit (Jupiter)](https://junit.org/junit5/docs/current/user-guide/) for unit and integration tests.
-- [Cucumber](https://cucumber.io) and gherkin specs for BDD style automation testing of the generator output and behaviour.
+- [Cucumber](https://cucumber.io) and gherkin specs for BDD style automation testing of the generator output and behaviour. See [Using the Cucumber framework](https://github.com/ScottLogic/datahelix/wiki/Using-the-Cucumber-framework) for more detail.
 
 All of the above are run automatically before any change is merged
 
