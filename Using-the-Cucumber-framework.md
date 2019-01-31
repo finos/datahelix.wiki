@@ -44,7 +44,7 @@ Operators are converted to English language equivalents for use in cucumber, so 
 * _`{field}` is null_, adds a null constraint to the profile for the field `field`
 * _`{field}` is anything but null_, adds a not(is null) constraint to the profile for field `field`
 * _`{field}` is `{operator}` `{operand}`_, adds an `operator` constraint to the field `field` with the data `operand`, see **operators** and **operands** sections below
-* _`{field}` is anything but `{operator}` `{operand}`_, adds a negated `constraint` constraint to the field `field` with the data `operand`, see **operators** and **operands** sections below
+* _`{field}` is anything but `{operator}` `{operand}`_, adds a negated `operator` constraint to the field `field` with the data `operand`, see **operators** and **operands** sections below
 * _there is a constraint:_, adds the given JSON block as a constraint as if it was read from the profile file itself 
 
 #### Operators
