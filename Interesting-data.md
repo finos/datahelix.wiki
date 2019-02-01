@@ -51,8 +51,8 @@ It would be more useful for the generator to emit data that matches some data th
 * an empty string
 * a string of 4 characters
 * a string of 1 character
-* a string of characters including non-ASCII characters - but never the less unicode characters
-* a string containing at least one [null character](https://en.wikipedia.org/wiki/Null_character) `\u0000`
+* a string of characters including non-ASCII characters - but never the less unicode characters - e.g. an :slightly_smiling_face:
+* a string containing at least one [null character](https://en.wikipedia.org/wiki/Null_character)
 
 The above generation strategy is called _interesting_ generation in the generator. The above list is indicative and designed to give a flavour of what the strategy is trying to achieve. 
 
