@@ -46,7 +46,7 @@ Unicode has 55,411 characters in [the basic multilingual plane](https://en.wikip
 
 Given this simple profile, using full-sequential generation you would expect to see _**170 trillion**_ rows, if the generator was unlimited in the number of rows it can emit. One of the goals of the DataHelix project is to generate data for testing systems, this amount of data for testing is complete, but in itself difficult for use due to its size.
 
-It would be more useful for the generator to emit data that matches some data that presents normal and abnormal attributes. If a user wanted to test that a tool can accept these strings you might expect the following scenarios:
+It would be more useful for the generator to emit data that matches some data that presents normal and abnormal attributes. If a user wanted to test that another product can accept these strings you might expect the following scenarios:
 
 * an empty string
 * a string of 4 characters
@@ -54,7 +54,9 @@ It would be more useful for the generator to emit data that matches some data th
 * a string of characters including non-ASCII characters - but never the less unicode characters
 * a string containing at least one `null` character `\u0000`
 
-The above generation strategy is called _interesting_ generation in the generator. The above list is indicative and designed to give a flavour of what the strategy is trying to achieve. Obviously the user may want to generate data that [deliberately violates](https://github.com/ScottLogic/datahelix/blob/master/generator/docs/DeliberateViolation.md) the given rules for the field, but still only emits _interesting_ values, for example you might test the following:
+The above generation strategy is called _interesting_ generation in the generator. The above list is indicative and designed to give a flavour of what the strategy is trying to achieve. 
+
+The user may also want to generate data that [deliberately violates](https://github.com/ScottLogic/datahelix/blob/master/generator/docs/DeliberateViolation.md) the given rules for the field, to test that the other product exhibits the expected behaviour when it is provided invalid data. If this was the case you might expect to test the system with the following data:
 
 * a null string
 * a string of 5 characters
