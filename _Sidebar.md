@@ -15,3 +15,4 @@
 * [[Feedback Channels]]
 * [[Contributing Guidelines]]
 * [[Contributor License Agreement]]
+* [[Testing strategy]]
