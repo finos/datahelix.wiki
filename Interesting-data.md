@@ -40,6 +40,6 @@ Unicode has 55,411 characters in [the basic multilingual plane](https://en.wikip
 
 | mode | what would be emitted | potential number of rows |
 | ---- | ---- | ---- |
-| full sequential | any string that is empty, 1, 2 or 3 combinations of any unicode characters | 1 + _U_ + _U_<sup>2</sup> + _U_<sup>3</sup> = ? |
+| full sequential | any string that is empty, 1, 2 or 3 combinations of any unicode characters | 1 + _U_ + _U_<sup>2</sup> + _U_<sup>3</sup> = 170,135,836,825,864 |
 | random | an infinite production of random values from full sequential | unlimited |
 | interesting | interesting strings that abide by the constraints | 3-4 |
