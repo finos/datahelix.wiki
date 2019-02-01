@@ -58,7 +58,8 @@ The above generation strategy is called _interesting_ generation in the generato
 
 The user may also want to generate data that [deliberately violates](https://github.com/ScottLogic/datahelix/blob/master/generator/docs/DeliberateViolation.md) the given rules for the field, to test that the other product exhibits the expected behaviour when it is provided invalid data. If this was the case you might expect to test the system with the following data:
 
-* a null string
+* no value (otherwise represented as `null`)
 * a string of 5 characters
-* a number
-* a date
+* a numeric value
+* a temporal value
+* a boolean value
