@@ -62,4 +62,4 @@ The user may also want to generate data that [deliberately violates](https://git
 * a temporal value
 * a boolean value
 
-The values that the generator will emit for various scenarios are [documented here] (in the codebase) #TODO - create and link to the document.
+The values that the generator will emit for various scenarios are [documented here] (in the codebase) #TODO - create and link to the document. Some of the scenarios are and are not met, see the linked document for details.
