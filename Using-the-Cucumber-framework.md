@@ -31,6 +31,7 @@ The framework supports setting configuration settings for the generator, definin
 * _the walker type is `{walkerType}`_ see [walker types](https://github.com/ScottLogic/datahelix/blob/master/docs/Options/GenerateOptions.md) - default: `cartesian_product`
 * _the data requested is `{generationMode}`_, either `violating` or `validating` - default: `validating`
 * _the generator can generate at most `{int}` rows_, ensures that the generator will only emit `int` rows, default: `10000000` (10 million)
+* _we do not violate constraint `{operator}`_, prevent this operator from being violated (see **Operators** section below), you can specify this step many times if required
 
 ### Defining the profile
 It is important to remember that constraints are built up of 3 components: a field, an operator and most commonly an operand. In the following example the operator is 'greaterThan' and the operand is 5.
