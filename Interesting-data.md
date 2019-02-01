@@ -60,3 +60,5 @@ The user may also want to generate data that [deliberately violates](https://git
 
 * a null string
 * a string of 5 characters
+* a number
+* a date
