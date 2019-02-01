@@ -43,3 +43,18 @@ Unicode has 55,411 characters in [the basic multilingual plane](https://en.wikip
 | full sequential | any string that is empty, 1, 2 or 3 combinations of any unicode characters | _#U_<sup>0</sup> + _#U_<sup>1</sup> + _#U_<sup>2</sup> + _#U_<sup>3</sup> = 170,135,836,825,864 |
 | random | an infinite production of random values from full sequential | unlimited |
 | interesting | interesting strings that abide by the constraints | 3-4 |
+
+Given this simple profile, using full-sequential generation you would expect to see _**170 trillion**_ rows, if the generator was unlimited in the number of rows it can emit. One of the goals of the DataHelix project is to generate data for testing systems, this amount of data for testing is complete, but in itself difficult for use due to its size.
+
+It would be more useful for the generator to emit data that matches some data that presents normal and abnormal attributes. If a user wanted to test that a tool can accept these strings you might expect the following scenarios:
+
+* an empty string
+* a string of 4 characters
+* a string of 1 character
+* a string of characters including non-ASCII characters - but never the less unicode characters
+* a string containing at least one `null` character `\u0000`
+
+The above generation strategy is called _interesting_ generation in the generator. The above list is indicative and designed to give a flavour of what the strategy is trying to achieve. Obviously the user may want to generate data that contravenes the given rules for the field, but still only emits _interesting_ values, for example you might test the following:
+
+* a null string
+* a string of 5 characters
