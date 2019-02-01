@@ -1,5 +1,3 @@
-Definition of testing tools, Frameworks and methodologies.
-
 Our strategy is to ensure all aspects of the generator are tested through some form of automation testing. We strive to ensure correctness, quality and prevent against regression.
 
 We will use tools that are common place and easy to read and use where possible, in order to clarify the tests and expectations of the project.
