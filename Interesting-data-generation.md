@@ -1,4 +1,4 @@
-The interesting generation mode exists to provide a means of generating smaller sets of data. To illustrate, consider the following profile:
+The _interesting generation mode_ exists to provide a means of generating smaller sets of data. To illustrate, consider the following profile:
 
 ```
 {
@@ -32,11 +32,9 @@ The interesting generation mode exists to provide a means of generating smaller 
 }
 ```
 
-The above describes a data set where there is one field which can emit any string so long as it is shorter than 5 characters.
+The above describes a data set where there is one field which can emit any string so long as it is shorter than 5 characters. The generator can emit the following (see [Generation strategies](https://github.com/ScottLogic/datahelix/blob/master/docs/Options/GenerateOptions.md)):
 
-The generator can emit the following (see [Generation strategies](https://github.com/ScottLogic/datahelix/blob/master/docs/Options/GenerateOptions.md)):
-
-Unicode has 55,411 characters in [the basic multilingual plane](https://en.wikipedia.org/wiki/Plane_(Unicode)) - that the generator will emit characters from. In the table below this number is represented as _#[U](https://en.wikipedia.org/wiki/Universal_set)_.
+Unicode has 55,411 code-points (valid characters) in [the basic multilingual plane](https://en.wikipedia.org/wiki/Plane_(Unicode)) - that the generator will emit characters from. In the table below this number is represented as _#[U](https://en.wikipedia.org/wiki/Universal_set)_.
 
 | mode | what would be emitted | potential number of rows |
 | ---- | ---- | ---- |
@@ -63,3 +61,5 @@ The user may also want to generate data that [deliberately violates](https://git
 * a numeric value
 * a temporal value
 * a boolean value
+
+The values that the generator will emit for various scenarios are [documented here] (in the codebase) #TODO - create and link to the document.
