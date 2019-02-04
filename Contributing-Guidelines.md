@@ -26,6 +26,7 @@ Issues should be created with:
 * Issue will have acceptance criteria
 * Issue will not be blocked by any other issues
 * Issue is understood, accepted and prioritised by lead developer, at least one (other) developer and at least one tester
+   * Impact analysis undertaken?
 
 ### Definition of done
 * Code compiles and all automation tests pass
