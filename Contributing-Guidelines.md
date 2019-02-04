@@ -68,7 +68,6 @@ The description should mention:
 - A description of what the purpose of the changes are
 - At a conceptual level what has been changed
 - What tests or other quality aspects have been reviewed and addressed
-- Which issue/s are being resolved or are related to the changes.
 
 A good example is:
 
@@ -98,6 +97,7 @@ A good example is:
 * The original contributor is responsible for handling any merge conflicts
 * The original contributor is responsible for merging the pull request, deleting the branch and ensuring the issue is closed
 * Pull requests should not be added to the kanban board
+* Pull requests must mention which issue/s are being resolved or have triggered the change
 
 ## Workflow
 Tickets should follow the following process:
