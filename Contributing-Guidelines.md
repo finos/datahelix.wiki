@@ -105,10 +105,11 @@ Tickets should follow the following process:
 1. Issue reviewed as part of the backlog review, a priority (or other category) will be assigned - see below
    * If required further investigation (requires-triage) or discussion (for-discussion) will be undertaken
    * Issues will be added to the "Not ready" column if added to the kanban board, pending review of readiness
+   * Once reviewed with the team the ready label will be added if the team agrees [it is ready to be worked on](#definition-of-ready), otherwise it will be either closed or scheduled for further review
 1. Issue brought into kanban backlog - see https://github.com/ScottLogic/datahelix/projects
 1. Issue is picked-up by a contributor and resolved, tests are added/updated, etc. pull-request is created
    * Issue is moved to the "Review" column when a pull request is raised that will complete the task
-1. Pull request is reviewed, tested and quality reviewed, if accepted pull-request is merged, branch deleted and issue is closed. See pull request details above.
+1. Pull request is reviewed, tested and quality reviewed, if accepted pull-request is merged, branch deleted and issue is closed. See pull request details above. The [definition of done](#definition-of-ready) should be considered when reviewing changes
 
 New issues may be created to address out-of-scope changes identified during the processing of the original issue, these should follow the above guidelines.
 
@@ -134,6 +135,7 @@ In addition the following labels will be used to clarify the importance or statu
 | low-priority | During backlog review it was decided this issue should be addressed when time allows |
 | requires-triage | During backlog review it was difficult to understand or prioritise the issue and further information is required, i.e. proving the issue is still relevant |
 | has-acceptance-criteria | This issue has a clear explanation of its acceptance criteria, the issue can be picked-up, it shouldn't be picked-up until it has acceptance criteria assigned and agreed. |
+| ready | During team review the it was agreed that this issue is ready to be worked on, according to the [definition of ready](https://github.com/ScottLogic/datahelix/wiki/Contributing-Guidelines#definition-of-ready) |
 
 Issues can have the medium-priority label and one other priority label to provide a greater detail on the importance of the issue (i.e. medium-priority & low-priority implies that its more important than a low-priority ticket).
 
