@@ -64,7 +64,8 @@ Each task should be reviewed for at most 5 minutes, if it takes longer then eith
 ## The kanban board
 The kanban board will have a number of columns with the purposes described below:
 
-| - | Not ready | Ready | In progress | Review | Done |
+| | Not ready | Ready | In progress | Review | Done |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | Description | Tickets that are considered in-scope for the milestone but are not ready, according to the [definition of ready](https://github.com/ScottLogic/datahelix/wiki/Contributing-Guidelines#definition-of-ready) | Tickets that are ready to be picked up, according to the [definition of ready](https://github.com/ScottLogic/datahelix/wiki/Contributing-Guidelines#definition-of-ready) | Tickets that are currently in progress | Tickets that are complete but require peer review | Tickets that have been completed, according to the [definition of done](https://github.com/ScottLogic/datahelix/wiki/Contributing-Guidelines#definition-of-done) |
-| Maximum | 6 | 15 | - | 5 | - |
+| Maximum | 6 | 15 | | 5 | |
+| Notes | | All tickets should have _ready_ label | | | |
