@@ -25,8 +25,9 @@ See [[Contributing guidelines]] for additional information about the process of 
 
 ### Daily stand-ups
 This is where the tickets on the board will be reviewed (normally by walking the In progress and Blocked on the board):
+* Status of each task in review
 * Progress of each task (identifying any blockers)
-* Status of blocked tickets (identifying whether it will be unblocked soon)
+* Review of number of not-ready tickets, consider whether a meeting should be setup to review them
 
 ### Planning
 This is where the following will be assessed and produced:
@@ -59,3 +60,10 @@ Tasks should be analysed in the following order given the time available:
 Each task should be reviewed for at most 5 minutes, if it takes longer then either:
 * A specific meeting should be scheduled to discuss, OR
 * A person should be assigned to split and/or further clarify the task at hand
+
+## The kanban board
+The kanban board will have a number of columns with the purposes described below:
+| - | Not ready | Ready | In progress | Review | Done |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| Description | Tickets that are considered in-scope for the milestone but are not ready, according to the [definition of ready](https://github.com/ScottLogic/datahelix/wiki/Contributing-Guidelines#definition-of-ready) | Tickets that are ready to be picked up, according to the [definition of ready](https://github.com/ScottLogic/datahelix/wiki/Contributing-Guidelines#definition-of-ready) | Tickets that are currently in progress | Tickets that are complete but require peer review | Tickets that have been completed |
+| Maximum | 6 | 15 | - | 5 | - |
