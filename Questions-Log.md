@@ -110,60 +110,60 @@ For these scenarios we ignore the constraints that cannot impact data from the s
 
 From the above scenario all data from the set would be produced as they are string values and not impacted by numeric constraints.
 
-## Interesting Mode Design Questions
+## 7 Interesting Mode Design Questions
 
-**1)	General**
-In interesting mode are multiple constraints managed by ANDing together or ORing together (like in violations)?
+**General**
+* In interesting mode are multiple constraints managed by ANDing together or ORing together (like in violations)?
 
-**2)	Equal to / InSet**
-Should we also emit a series of canned responses for the inferred type of the equalTo?
+**Equal to / InSet**
+* Should we also emit a series of canned responses for the inferred type of the equalTo?
 
-**3)	Of Type**
-Should the canned responses that are emitted be extended to provide more interesting data? Currently the only ‘interesting’ string is “Lorem Ipsum” which is a very basic string.
-Should the canned responses of other types be emitted?
+**Of Type**
+* Should the canned responses that are emitted be extended to provide more interesting data? Currently the only ‘interesting’ string is “Lorem Ipsum” which is a very basic string.
+* Should the canned responses of other types be emitted?
 
-**4)	Regex**
-Regex only uses the earliest character in the regex. Should we extend this to include other characters from the regex (the last character)?
-A containing regex could be any string of any length, how is an interesting string picked and created?
-How should multiple boundaries in a regex [abcXYZ] be handled? Should it create the boundaries around the gaps in the regex?
-Should any canned responses have a regex constraint applied so as to not be created in error?
+**Regex**
+* Regex only uses the earliest character in the regex. Should we extend this to include other characters from the regex (the last character)?
+* A containing regex could be any string of any length, how is an interesting string picked and created?
+* How should multiple boundaries in a regex [abcXYZ] be handled? Should it create the boundaries around the gaps in the regex?
+* Should any canned responses have a regex constraint applied so as to not be created in error?
 
-**5)	Of Length**
-This would create a length of whitespaces, what makes a length of whitespaces interesting data?
-Is there a risk that some systems will treat a length of whitespaces as a null or empty string?
-Should the canned string “lorem ipsum” be created when this is not the length specified?
-Should canned responses that are not strings be generated?
+**Of Length**
+* This would create a length of whitespaces, what makes a length of whitespaces interesting data?
+* Is there a risk that some systems will treat a length of whitespaces as a null or empty string?
+* Should the canned string “lorem ipsum” be created when this is not the length specified?
+* Should canned responses that are not strings be generated?
 
-**6)	longerThan**
-What is the longest string that can be produces, would it be interesting to emit that?
+**longerThan**
+* What is the longest string that can be produces, would it be interesting to emit that?
 
-**7)	a Valid (ISIN)**
-ISIN is not one of the canned string responses, so would ISIN be generated?
-Should valid ISIN be added to the canned responses for ofType string?
-Should the canned string “lorem ipsum” be created, as this is not an ISIN?
-Only three interesting ISINs are created, do these cover enough interesting ISIN cases? How have these been picked?
+**a Valid (ISIN)**
+* ISIN is not one of the canned string responses, so would ISIN be generated?
+* Should valid ISIN be added to the canned responses for ofType string?
+* Should the canned string “lorem ipsum” be created, as this is not an ISIN?
+* Only three interesting ISINs are created, do these cover enough interesting ISIN cases? How have these been picked?
 
-**8)	Greater Than**
-Should this create values +1 and +2 of the value requested?
-How should decimal values behave?
-What happens when we request a value greater than the 32 bit value of 2147483646? There’s no upper boundary canned response, so what gets generated?
-Should we create the celing boundary for big decimal as an interesting number?
-Are integer / float / big decimal thresholds interesting numbers to generate from a business value, why not create any decimal values etc… instead?
+**Greater Than**
+* Should this create values +1 and +2 of the value requested?
+* How should decimal values behave?
+* What happens when we request a value greater than the 32 bit value of 2147483646? There’s no upper boundary canned response, so what gets generated?
+* Should we create the celing boundary for big decimal as an interesting number?
+* Are integer / float / big decimal thresholds interesting numbers to generate from a business value, why not create any decimal values etc… instead?
 
-**9)	Less Than**
-What happens when we request to create data lower than the 32bit threshold of -2147483648? There’s no lower boundary canned response, so what gets generated?
-Should we create the floor boundary for big decimal as an interesting number?
-Are integer / float / big decimal thresholds interesting numbers to generate from a business value, why not create any decimal values etc… instead?
+**Less Than**
+* What happens when we request to create data lower than the 32bit threshold of -2147483648? There’s no lower boundary canned response, so what gets generated?
+* Should we create the floor boundary for big decimal as an interesting number?
+* Are integer / float / big decimal thresholds interesting numbers to generate from a business value, why not create any decimal values etc… instead?
 
-**10)	granularTo**
-There is no understanding of what granular To will do, this needs to be designed.
-GreaterThan + GranularTo: would this create the "greater than value" +"granular value"?
+**granularTo**
+* There is no understanding of what granular To will do, this needs to be designed.
+* GreaterThan + GranularTo: would this create the "greater than value" +"granular value"?
 
-**11)	After**
-Currently the system creates the value + one second (smallest possible after value) – Is this interesting from a business perspective? What should be the unit of before/after used in interesting mode to generate values?
-Are there specifically interesting dates that we should add (leap years, millenniums, epoch dates)?
+**After**
+* Currently the system creates the value + one second (smallest possible after value) – Is this interesting from a business perspective? What should be the unit of before/after used in interesting mode to generate values?
+* Are there specifically interesting dates that we should add (leap years, millenniums, epoch dates)?
 
-**12)	Before**
-Currently the system creates the value - one second (smallest possible after value) – Is this interesting from a business perspective? What should be the unit of before/after used in interesting mode to generate values?
-Should we only generate the canned response of 0000-01-01T00:00:00.000 for all interesting before values?
-Are there specifically interesting dates that we should add (leap years, millenniums, epoch dates)?
+**Before**
+* Currently the system creates the value - one second (smallest possible after value) – Is this interesting from a business perspective? What should be the unit of before/after used in interesting mode to generate values?
+* Should we only generate the canned response of 0000-01-01T00:00:00.000 for all interesting before values?
+* Are there specifically interesting dates that we should add (leap years, millenniums, epoch dates)?
