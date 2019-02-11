@@ -113,7 +113,7 @@ From the above scenario all data from the set would be produced as they are stri
 ## 7 Interesting Mode Design Questions
 
 **General**
-* In interesting mode are multiple constraints managed by ANDing together or ORing together (like in violations)?
+* ~In interesting mode are multiple constraints managed by ANDing together or ORing together (like in violations)?~ **Decision: These constraints will be ORed together.**
 
 **Equal to / InSet**
 * Should we also emit a series of canned responses for the inferred type of the equalTo?
