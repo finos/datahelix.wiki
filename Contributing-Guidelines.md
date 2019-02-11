@@ -58,7 +58,7 @@ Branches can be rebased by the author if only used by the author. Branches shoul
 Commits should clearly describe the change being applied, ideally one change per commit. See [CONTRIBUTING.md](https://github.com/ScottLogic/datahelix/blob/master/.github/CONTRIBUTING.md#commit-and-pr-messages) for more guidance.
 
 ## Pull requests
-Pull requests should be created once the author is ready for reviews from other contributors.
+Pull requests should be created once the author is ready for reviews from other contributors. Each pull request should include the issue number it resolves or relates to in its title.
 
 Pull requests should be closed or merged promptly. Branches should be deleted as the pull request is merged. If the pull request is closed the branch should be deleted if the changes are refused or being discarded for any reason.
 
