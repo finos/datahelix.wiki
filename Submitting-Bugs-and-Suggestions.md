@@ -37,13 +37,14 @@ Don't feel bad if we can't reproduce the issue and ask for more information!
 If you are interested in fixing issues and contributing directly to the code base, please see the document [[How to Contribute]].
 
 ## Categorisation of 'epics'
-Epics are tasks that represent multiple tasks in a group. 
+An agile epic is a body of work that can be broken down into specific tasks (called “stories,” or “user stories”) based on the needs/requests of customers or end users. [Atlassian](https://www.atlassian.com/agile/project-management/epics)
 
 ### Criteria for epics
 Issues can be categorised as epics if they meet the following criteria:
-- [ ] Change/s involve multiple phases of development, described as separate issues, each of which leaves the tool in a workable state
+- [ ] Change/s is related to a single 'feature' or improvement but is divided into 2+ issues for completion
+- [ ] ?
 
-Changes to documentation, introduction/amendment of tests are all considered requirements of each issue, not the epic. Each issue that forms part of the epic should address these points as appropriate.
+Changes to documentation, introduction/amendment of tests are all considered requirements of each epic-issue, not the epic itself. Each epic-issue should address these points as appropriate as per the [Definition of done](https://github.com/ScottLogic/datahelix/wiki/Contributing-Guidelines#definition-of-done)
 
 ### Categorisation
 GitHub doesn't support describing grouping of issues together. 
