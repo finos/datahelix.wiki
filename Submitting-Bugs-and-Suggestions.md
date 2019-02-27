@@ -41,21 +41,20 @@ An agile epic is a body of work that can be broken down into specific tasks (cal
 
 ### Criteria for epics
 Issues can be categorised as epics if they meet the following criteria:
-- [ ] Change/s is related to a single 'feature' or improvement but is divided into 2+ issues for completion
-- [ ] ?
+- [ ] High-level change/s related to a single 'feature' or improvement but is divided into 2+ issues for completion
 
-Changes to documentation, introduction/amendment of tests are all considered requirements of each epic-issue, not the epic itself. Each epic-issue should address these points as appropriate as per the [Definition of done](https://github.com/ScottLogic/datahelix/wiki/Contributing-Guidelines#definition-of-done)
-
-### Categorisation
+### Categorisation/Process/Creation
 GitHub doesn't support describing grouping of issues together. 
 At present the following processes (both together) are being used to identify and group epic's together. One or more may be retired after a trial period - starting 26/02/2019.
 
 For the 'epic' issue
 - Attach the 'epic' label
 - Attach a custom label (starting with `epic:`) describing the epic, e.g. **epic:json-schema**
-- Ensure the summary describes the feature or goal of the epic
+- Ensure the title is concise and clear
+- Ensure the description describes the feature or goal of the epic and motivation
 
 For all 'child' tasks
 - Attach the custom epic-label, e.g. **epic:json-schema**
 - Include the issue reference for the epic in the issue subject, e.g. **35- Validate profile against schema**
 
+Changes will be implemented to the code-base or documentation in child tasks
