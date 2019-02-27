@@ -55,6 +55,6 @@ For the 'epic' issue
 
 For all 'child' tasks
 - Attach the custom epic-label, e.g. **epic:json-schema**
-- Include the issue reference for the epic in the issue subject, e.g. **35- Validate profile against schema**
+- Include the issue reference for the epic in the issue subject, e.g. **Validate profile against schema (E:35)**
 
 Changes will be implemented to the code-base or documentation in child tasks
