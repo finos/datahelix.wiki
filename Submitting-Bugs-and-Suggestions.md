@@ -35,3 +35,26 @@ Don't feel bad if we can't reproduce the issue and ask for more information!
 
 ## Contributing Fixes
 If you are interested in fixing issues and contributing directly to the code base, please see the document [[How to Contribute]].
+
+## Categorisation of 'epics'
+Epics are tasks that represent multiple tasks in a group. 
+
+### Criteria for epics
+Issues can be categorised as epics if they meet the following criteria:
+- [ ] Change/s involve multiple phases of development, described as separate issues, each of which leaves the tool in a workable state
+
+Changes to documentation, introduction/amendment of tests are all considered requirements of each issue, not the epic. Each issue that forms part of the epic should address these points as appropriate.
+
+### Categorisation
+GitHub doesn't support describing grouping of issues together. 
+At present the following processes (both together) are being used to identify and group epic's together. One or more may be retired after a trial period - starting 26/02/2019.
+
+For the 'epic' issue
+- Attach the 'epic' label
+- Attach a custom label (starting with `epic:`) describing the epic, e.g. **epic:json-schema**
+- Ensure the summary describes the feature or goal of the epic
+
+For all 'child' tasks
+- Attach the custom epic-label, e.g. **epic:json-schema**
+- Include the issue reference for the epic in the issue subject, e.g. **35- Validate profile against schema**
+
