@@ -106,6 +106,7 @@ And there is a constraint:
 ### Cucumber test style guide
 * Tests should be written to validate one piece of logic only per test.
 * Tests should specify definite expected results rather than using "should include".
+* All tables should use pipe characters "|" to denote the edges of the table and the table should be sized according to the largest item in the table.
 * The indentation of cucumber tests should be:
 >   * **Feature / Background / Scenario / Scenario outline** - 0 spaces
 >   * **Given / When / Then** - 5 spaces
