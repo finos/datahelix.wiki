@@ -107,7 +107,7 @@ And there is a constraint:
 * Tests should be written to validate one piece of logic only per test.
 * Tests should specify definite expected results rather than using "should include".
 * The indentation of cucumber tests should be:
->    **Feature / Background / Scenario / Scenario outline** - 0 spaces
->    **Given / When / Then** - 5 spaces
->    **And** - 7 spaces
->    **Tables / JSON snippets** - 2 spaces indented from the And
+>   * **Feature / Background / Scenario / Scenario outline** - 0 spaces
+>   * **Given / When / Then** - 5 spaces
+>   * **And** - 7 spaces
+>   * **Tables / JSON snippets** - 2 spaces indented from the And
