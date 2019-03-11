@@ -102,3 +102,12 @@ And there is a constraint:
 * _the following data should be included in what is generated:_, executes the generator and asserts that no exceptions were thrown and the given data is present in the generated data (regardless of order)
 * _the following data should not be included in what is generated:_, executes the generator and asserts that no exceptions were thrown and the given data is **not** present in the generated data (regardless of order)
 * _some data should be generated_, executes the generator and asserts that at least one row of data was emitted
+
+### Cucumber test style guide
+* Tests should be written to validate one piece of logic only per test.
+* Tests should specify definite expected results rather than using "should include".
+* The indentation of cucumber tests should be:
+   **Feature / Background / Scenario / Scenario outline** - 0 spaces
+   **Given / When / Then** - 5 spaces
+   **And** - 7 spaces
+   **Tables / JSON snippets** - 2 spaces indented from the and
