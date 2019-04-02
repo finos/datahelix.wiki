@@ -61,3 +61,93 @@ Building via Maven
 1. Generator release package can be found in `<repository-root>\generator\target\generator.jar`
 1. Schemas package can be found in `<repository-root>\schemas\target\schemas.jar`
 1. Draft a new release in GitHub (see instructions at top of this page)
+
+### Testing the release
+Run the following tests over the produced .jar file once it has been built. These tests should be run before the .jar file is uploaded.
+
+1. `java -jar generator.jar generate --replace -t interesting -n 1000 profile.json output/interesting-1000.csv`
+1. `java -jar generator.jar generate --replace -t random -n 1000 profile.json output/random-1000.csv`
+1. `java -jar generator.jar generate --replace -t random --violate -n 100 profile.json output/`
+1. `java -jar generator.jar generate --replace -t random -o json -n 100 profile.json output/random-100.json`
+
+All of the above should succeed given the following profile:
+```json
+{
+  "description": "graduates",
+  "schemaVersion": "0.1",
+  "fields": [
+    { "name": "first-name" },
+	{ "name": "age" },
+	{ "name": "date_of_graduation" },
+	{ "name": "gender" }
+  ],
+  "rules": [
+	{ 
+		"rule": "data types",
+		"constraints": [
+			{
+			  "field": "first-name",
+			  "is": "ofType",
+			  "value": "string"
+			},
+			{
+			  "field": "age",
+			  "is": "ofType",
+			  "value": "integer"
+			},
+			{
+			  "field": "date_of_graduation",
+			  "is": "ofType",
+			  "value": "datetime"
+			},
+			{
+			  "field": "gender",
+			  "is": "ofType",
+			  "value": "string"
+			},
+			{
+				"not": { "field": "first-name", "is": "null" }
+			},
+			{
+				"not": { "field": "age", "is": "null" }
+			}		
+		]  
+	},
+	{
+		"rule": "content",
+		"constraints": [
+			{
+			  "field": "first-name",
+			  "is": "matchingRegex",
+			  "value": "[A-Z]{1}[a-z]{0,9}"
+			},
+			{
+			  "field": "age",
+			  "is": "greaterThanOrEqualTo",
+			  "value": 18
+			},
+			{
+			  "field": "age",
+			  "is": "lessThan",
+			  "value": 99
+			},
+			{
+			  "field": "date_of_graduation",
+			  "is": "afterOrAt",
+			  "value": { "date": "2001-01-01T00:00:00.000" }
+			},
+			{
+			  "field": "date_of_graduation",
+			  "is": "before",
+			  "value": { "date": "2019-01-01T00:00:00.000" }
+			},
+			{
+			  "field": "gender",
+			  "is": "inSet",
+			  "values": [ "M", "F" ]
+			}
+		]
+	}
+  ]
+}
+```
