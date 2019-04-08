@@ -18,7 +18,7 @@ All of the above are run automatically before any change is merged
 ### Examples
 #### Cucumber (gherkin specs)
 
-```
+```gherkin
 Background:
      Given the generation strategy is full
 
@@ -36,13 +36,13 @@ Scenario: Running an 'inSet' request that includes strings with roman alphabet l
 
 All cucumber scenarios are run automatically for every pull request. To prevent a scenario from running automatically, you can add the `@ignore` tag. You should include a reason for why it has been ignored. Ideally an issue ticket should be referenced (and created if necessary) for the task of including (removing the `@ignore` tag).
 
-```
+```gherkin
 @ignore #description of why test is ignored, to be investigated/resolved in #123
 Scenario: ...
 ```
 
 #### JUnit (Jupiter) 
-```
+```java
 public class FixedFieldTests {
     @Test
     public void getFieldSpecForCurrentValue_fieldSpecNullAndCurrentValueNull_returnsFieldSpecWithSetRestrictionsAndNotNullRestrictions() {
@@ -67,11 +67,50 @@ public class FixedFieldTests {
 Things to remember:
 * Use the JUnit Jupiter `org.junit.jupiter.api.Test` annotation
 * Use the [_AAA_](https://medium.com/@pjbgf/title-testing-code-ocd-and-the-aaa-pattern-df453975ab80) pattern for test layout, readability is key
+* Include `//Arrange`, `//Act`, `//Assert` if you think it helps, otherwise it is acceptable to use whitespace to define the groups
 * If you `@Disable` tests, include a reason and a issue reference for resolution
 * Ensure test fixtures are in the same (test) package as production code
 * Ensure fixture class is named `<production-class-name>Tests`, like in example above
-* Describe each test appropriately
+* Name each test appropriately, should be in the format `<method>_<scenario>_<expectation>`
 * Ensure each test is focused to one aspect, don't test more than one thing at a time
+* Use `@BeforeAll` or `@BeforeEach` annotations over methods that can reduce repetition for all/every test
+
+### Examples
+
+#### Good
+```java
+@Test
+void equals_fieldSpecHasSetRestrictionsAndOtherObjectSetRestrictionsNull_returnsFalse() {
+    FieldSpec fieldSpec = FieldSpec.Empty
+        .withSetRestrictions(new SetRestrictions(null, null), null);
+
+    boolean result = fieldSpec.equals(FieldSpec.Empty);
+
+    Assert.assertFalse(
+        "Expected that when the field spec has set restrictions and the other object set restrictions are null a false value should be returned but was true",
+        result
+    );
+}
+```
+
+Why:
+- Test is clearly named
+- Groups are clearly deliniated, by whitespace, for the AAA structure
+- There is only one thing being tested at a time
+- The test method is short and can be seen on one screen at any time
+
+#### Bad
+```java
+@TestFactory
+Collection<DynamicTest> decisionTreeOptimiser_givenProfileInputs_resultEqualsProfileOutputs() {
+    return doTest(new OptimiseTestStrategy());
+}
+```
+
+Why:
+- What is being tested, `doTest()` could do any number of things
+- There is no arrange, act or assert groups
+- There is no clarity over what is being asserted or clarity over what is being tested
 
 # Methodology
 We want to ensure, where possible, all aspects of the generator are tested for quality and correctness. The we have chosen behavioural testing, using cucumber and gherkin specs, for clarity. This allows for clear and efficient testing of the generator with the real-world in mind.
