@@ -1,4 +1,4 @@
-![](https://github.com/ScottLogic/datahelix/blob/master/wikiimages/DEG%20Overview%20MVP.png)
+![](https://scottlogic.github.io/datahelix/images/DEG%20Overview%20MVP.png)
 
 ## As an analyst I want to specify that a data field ...
 * .. must be convertible to a number that is less than a constant.
