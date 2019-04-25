@@ -4,8 +4,8 @@ The following mind maps illustrate the explored desired outcomes for the relevan
 
 ## Generate
 
-![A mindmap showing the expected outputs produced when using the generate command with different inputs](https://github.com/ScottLogic/datahelix/blob/master/wikiimages/GenerateInputScenarios.png)
+![A mindmap showing the expected outputs produced when using the generate command with different inputs](https://scottlogic.github.io/datahelix/images/GenerateInputScenarios.png)
 
 ## Visualise
 
-![A mindmap showing the expected outputs produced when using the visualise command with different inputs](https://github.com/ScottLogic/datahelix/blob/master/wikiimages/VisualiseInputScenarios.png)
+![A mindmap showing the expected outputs produced when using the visualise command with different inputs](https://scottlogic.github.io/datahelix/images/VisualiseInputScenarios.png)
