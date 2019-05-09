@@ -48,7 +48,7 @@ Download and install Gradle, following the [Gradle install instructions](https:/
 
 ### Migrating from Maven to Gradle
 1. After pulling, verify that `build.gradle` is present, and `pom.xml` is missing
-1. Delete `.idea` folder
+1. Delete `.idea/compilers.xml` file
 1. `File -> Invalidate caches and restart`
 1. Import Gradle Project, accepting the local wrapper
 1. If any issues occur it may be worth restarting again. Cloning the repo again is a safe fallback option.
