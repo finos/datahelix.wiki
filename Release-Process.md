@@ -41,7 +41,26 @@ Once the artifacts have been generated, we will configure InjelliJ to build the 
 
 ----
 
-Building via Maven
+Building via Gradle
+
+### Installing Gradle on Windows
+Download and install Gradle, following the [Gradle install instructions](https://gradle.org/install/)
+
+### Migrating from Maven to Gradle
+1. After pulling, verify that `build.gradle` is present, and `pom.xml` is missing
+1. Delete `.idea` folder
+1. `File -> Invalidate caches and restart`
+1. Import Gradle Project, accepting the local wrapper
+1. If any issues occur it may be worth restarting again. Cloning the repo again is a safe fallback option.
+
+### Building package with Gradle
+1. CD to `<repository-root>`
+1. `gradle :generator:build :schema:build` (will build and test both schemas and generator projects)
+1. Generator release package can be found in `<repository-root>\generator\build\libs\`
+1. Schemas package can be found in `<repository-root>\schemas\build\libs\`
+1. Draft a new release in GitHub (see instructions at top of this page)
+
+Building via Maven (Legacy)
 
 ### Installing Maven on Windows (without the Unix subsystem)
 1. Download maven from [Maven downloads page](https://maven.apache.org/download.cgi)
