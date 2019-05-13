@@ -18,7 +18,8 @@ git clone https://github.com/ScottLogic/datahelix.git
 - IntelliJ or other Java IDE capable of running JUnit tests
 
 ### Build
-- Open the repository in your IDE, or run `mvn clean compile test`
+- Open the repository in your IDE, or run `gradle :generator:clean :generator:fatJar`
+- See the[migrating from Maven instructions](https://github.com/ScottLogic/datahelix/wiki/Release-Process#migrating-from-maven-to-gradle) if you are migrating up from a pre-Gradle version (v0.1.2 - Beta 3)
 
 ### Run
 - `generate -w=reductive --no-partition "<repository-root>\examples\actor-names\profile.json" "test-profile.csv"`
