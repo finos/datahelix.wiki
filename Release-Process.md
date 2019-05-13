@@ -55,7 +55,7 @@ Download and install Gradle, following the [Gradle install instructions](https:/
 
 ### Building package with Gradle
 1. CD to `<repository-root>`
-1. `gradle :generator:fatJar :schema:jar` (will build and test both schemas and generator projects)
+1. `gradle :generator:fatJar :schemas:jar` (will build and test both schemas and generator projects)
 1. Generator release package can be found in `<repository-root>\generator\build\libs\`
 1. Schemas package can be found in `<repository-root>\schemas\build\libs\`
 1. Draft a new release in GitHub (see instructions at top of this page)
