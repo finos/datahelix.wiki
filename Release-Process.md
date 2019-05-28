@@ -65,7 +65,7 @@ Run the following tests over the produced .jar file once it has been built. Thes
 
 1. `java -jar generator.jar generate --replace -t interesting -n 1000 profile.json output/interesting-1000.csv`
 1. `java -jar generator.jar generate --replace -t random -n 1000 profile.json output/random-1000.csv`
-1. `java -jar generator.jar generate --replace -t random --violate -n 100 profile.json output/`
+1. `java -jar generator.jar violate --replace -t random -n 100 profile.json output/`
 1. `java -jar generator.jar generate --replace -t random -o json -n 100 profile.json output/random-100.json`
 
 All of the above should succeed given the following profile:
