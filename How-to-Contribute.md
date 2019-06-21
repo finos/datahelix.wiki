@@ -45,7 +45,7 @@ Check out the [full issues list](https://github.com/ScottLogic/datahelix/issues?
 To improve the chances to get a pull request merged you should select an issue that is labelled with the [`help-wanted`](https://github.com/ScottLogic/datahelix/labels/help-wanted) or [`bug`](https://github.com/ScottLogic/datahelix/labels/bug) labels. If the issue you want to work on is not labelled with `help-wanted` or `bug`, you can start a conversation with the issue owner asking whether an external contribution will be considered.
 
 ## Suggestions
-We're also interested in your feedback for the future of the DataHelix. You can submit a suggestion or feature request through the issue tracker. Please include as much information to help define them clearly.
+We're also interested in your feedback for the future of the DataHelix. You can submit a suggestion or feature request through the issue tracker. Please include as much information as possible to help define this clearly.
 
 ## Discussion Etiquette
 
