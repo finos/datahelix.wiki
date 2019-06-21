@@ -37,7 +37,7 @@ Don't feel bad if we can't reproduce the issue and ask for more information!
 If you are interested in fixing issues and contributing directly to the code base, please see the document [[How to Contribute]].
 
 ## Categorisation of 'epics'
-An agile epic is a body of work that can be broken down into specific tasks (called “stories,” or “user stories”) based on the needs/requests of customers or end users. [Atlassian](https://www.atlassian.com/agile/project-management/epics)
+An agile [epic](https://www.atlassian.com/agile/project-management/epics) is a body of work that can be broken down into specific tasks (called “stories,” or “user stories”) based on the needs/requests of customers or end users.
 
 ### Criteria for epics
 Issues can be categorised as epics if they meet the following criteria:
