@@ -2,7 +2,7 @@ The _interesting generation mode_ exists to provide a means of generating smalle
 
 ```
 {
-	"schemaVersion": "v3",
+	"schemaVersion": "0.1",
 	"fields": [
 		{ "name": "field1" }
 	],
