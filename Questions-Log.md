@@ -1,5 +1,5 @@
 
-## 6 How are contradicting constraints for a different type handled? **ANSWERED**
+## How are contradicting constraints for a different type handled? **ANSWERED**
 
 If a profile contains a set of strings but tries to also use a numeric field constraint (such as `greaterThan`) how should that be handled?
 
