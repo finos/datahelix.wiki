@@ -2,7 +2,6 @@
 
 **Design**
 * [[Vision]]
-* [[Personas]]
 
 **Project Management**
 * [[Roadmap]]
